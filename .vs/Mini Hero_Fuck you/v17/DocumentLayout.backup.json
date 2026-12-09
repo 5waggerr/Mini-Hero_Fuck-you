@@ -1,0 +1,282 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unity sources\\Mini Hero_Fuck you\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\plugins\\assembly-csharp-firstpass\\tuifont.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|solutionrelative:assets\\plugins\\assembly-csharp-firstpass\\tuifont.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|d:\\unity sources\\mini hero_fuck you\\assets\\scripts\\assembly-csharp\\izombiesnipercartoonuiwin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\assembly-csharp\\izombiesnipercartoonuiwin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\scripts\\assembly-csharp\\mobilemovietexture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\assembly-csharp\\mobilemovietexture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\scripts\\assembly-csharp\\assetstream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\assembly-csharp\\assetstream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\scripts\\assembly-csharp\\channeltexture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\assembly-csharp\\channeltexture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\plugins\\assembly-csharp-firstpass\\iphoneinputmgr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|solutionrelative:assets\\plugins\\assembly-csharp-firstpass\\iphoneinputmgr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\plugins\\assembly-csharp-firstpass\\tuiinputmanagerwindows.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|solutionrelative:assets\\plugins\\assembly-csharp-firstpass\\tuiinputmanagerwindows.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\plugins\\assembly-csharp-firstpass\\tuicamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|solutionrelative:assets\\plugins\\assembly-csharp-firstpass\\tuicamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\plugins\\assembly-csharp-firstpass\\tui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|solutionrelative:assets\\plugins\\assembly-csharp-firstpass\\tui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\plugins\\assembly-csharp-firstpass\\tuiinputmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|solutionrelative:assets\\plugins\\assembly-csharp-firstpass\\tuiinputmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\plugins\\assembly-csharp-firstpass\\uihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|solutionrelative:assets\\plugins\\assembly-csharp-firstpass\\uihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\scripts\\assembly-csharp\\trinitimeshanimation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\assembly-csharp\\trinitimeshanimation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\scripts\\assembly-csharp\\izombiesnipergameui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\assembly-csharp\\izombiesnipergameui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\scripts\\assembly-csharp\\izombiesnipergamescenebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\assembly-csharp\\izombiesnipergamescenebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\scripts\\assembly-csharp\\izombiesniperbunker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\assembly-csharp\\izombiesniperbunker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|D:\\unity sources\\Mini Hero_Fuck you\\assets\\plugins\\assembly-csharp-firstpass\\utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F824087-F04B-F7EF-9E02-52585A3352BB}|Assembly-CSharp-firstpass.csproj|solutionrelative:assets\\plugins\\assembly-csharp-firstpass\\utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "iZombieSniperCartoonUIWin.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\iZombieSniperCartoonUIWin.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Assembly-CSharp\\iZombieSniperCartoonUIWin.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\iZombieSniperCartoonUIWin.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Assembly-CSharp\\iZombieSniperCartoonUIWin.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAcwIAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T16:00:17.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssetStream.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\AssetStream.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Assembly-CSharp\\AssetStream.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\AssetStream.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Assembly-CSharp\\AssetStream.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:02:00.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChannelTexture.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\ChannelTexture.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Assembly-CSharp\\ChannelTexture.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\ChannelTexture.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Assembly-CSharp\\ChannelTexture.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:01:41.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MobileMovieTexture.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\MobileMovieTexture.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Assembly-CSharp\\MobileMovieTexture.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\MobileMovieTexture.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Assembly-CSharp\\MobileMovieTexture.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAowJ0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:55:17.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TUIFont.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\TUIFont.cs",
+              "RelativeDocumentMoniker": "Assets\\Plugins\\Assembly-CSharp-firstpass\\TUIFont.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\TUIFont.cs",
+              "RelativeToolTip": "Assets\\Plugins\\Assembly-CSharp-firstpass\\TUIFont.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAgwEEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:44:27.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TUICamera.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\TUICamera.cs",
+              "RelativeDocumentMoniker": "Assets\\Plugins\\Assembly-CSharp-firstpass\\TUICamera.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\TUICamera.cs",
+              "RelativeToolTip": "Assets\\Plugins\\Assembly-CSharp-firstpass\\TUICamera.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAgwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:32:36.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TUI.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\TUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Plugins\\Assembly-CSharp-firstpass\\TUI.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\TUI.cs",
+              "RelativeToolTip": "Assets\\Plugins\\Assembly-CSharp-firstpass\\TUI.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:32:18.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TUIInputManagerWindows.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\TUIInputManagerWindows.cs",
+              "RelativeDocumentMoniker": "Assets\\Plugins\\Assembly-CSharp-firstpass\\TUIInputManagerWindows.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\TUIInputManagerWindows.cs",
+              "RelativeToolTip": "Assets\\Plugins\\Assembly-CSharp-firstpass\\TUIInputManagerWindows.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowGMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:31:34.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TUIInputManager.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\TUIInputManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Plugins\\Assembly-CSharp-firstpass\\TUIInputManager.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\TUIInputManager.cs",
+              "RelativeToolTip": "Assets\\Plugins\\Assembly-CSharp-firstpass\\TUIInputManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:31:15.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "iPhoneInputMgr.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\iPhoneInputMgr.cs",
+              "RelativeDocumentMoniker": "Assets\\Plugins\\Assembly-CSharp-firstpass\\iPhoneInputMgr.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\iPhoneInputMgr.cs",
+              "RelativeToolTip": "Assets\\Plugins\\Assembly-CSharp-firstpass\\iPhoneInputMgr.cs",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAgwOMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:23:38.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UIHelper.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\UIHelper.cs",
+              "RelativeDocumentMoniker": "Assets\\Plugins\\Assembly-CSharp-firstpass\\UIHelper.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\UIHelper.cs",
+              "RelativeToolTip": "Assets\\Plugins\\Assembly-CSharp-firstpass\\UIHelper.cs",
+              "ViewState": "AgIAAOQCAAAAAAAAAAAqwP4CAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:15:51.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TrinitiMeshAnimation.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\TrinitiMeshAnimation.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Assembly-CSharp\\TrinitiMeshAnimation.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\TrinitiMeshAnimation.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Assembly-CSharp\\TrinitiMeshAnimation.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAApwKwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:12:57.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "iZombieSniperGameUI.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\iZombieSniperGameUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Assembly-CSharp\\iZombieSniperGameUI.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\iZombieSniperGameUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Assembly-CSharp\\iZombieSniperGameUI.cs",
+              "ViewState": "AgIAAIoCAAAAAAAAAAApwJsCAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:12:47.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "iZombieSniperGameSceneBase.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\iZombieSniperGameSceneBase.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Assembly-CSharp\\iZombieSniperGameSceneBase.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\iZombieSniperGameSceneBase.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Assembly-CSharp\\iZombieSniperGameSceneBase.cs",
+              "ViewState": "AgIAAMoDAAAAAAAAAAAAAOcDAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:11:33.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "iZombieSniperBunker.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\iZombieSniperBunker.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Assembly-CSharp\\iZombieSniperBunker.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Scripts\\Assembly-CSharp\\iZombieSniperBunker.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Assembly-CSharp\\iZombieSniperBunker.cs",
+              "ViewState": "AgIAAM4AAAAAAAAAAAAQwN8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:09:30.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Utils.cs",
+              "DocumentMoniker": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\Utils.cs",
+              "RelativeDocumentMoniker": "Assets\\Plugins\\Assembly-CSharp-firstpass\\Utils.cs",
+              "ToolTip": "D:\\unity sources\\Mini Hero_Fuck you\\Assets\\Plugins\\Assembly-CSharp-firstpass\\Utils.cs",
+              "RelativeToolTip": "Assets\\Plugins\\Assembly-CSharp-firstpass\\Utils.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAqwJEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:08:47.246Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

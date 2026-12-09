@@ -1,0 +1,1799 @@
+ScriptsOnlyBuild:
+  usedScripts:
+    Assembly-CSharp:
+    - CBillBoard
+    - iMovieAudio
+    - iZombieSniperAC130
+    - iZombieSniperAlphaDisappear
+    - iZombieSniperAnimEvent
+    - iZombieSniperBullet
+    - iZombieSniperGridInfoConfig
+    - iZombieSniperGunConfig
+    - iZombieSniperIconConfig
+    - iZombieSniperPerfabManager
+    - iZombieSniperRocket
+    - iZombieSniperShadow
+    - iZombieSniperTexture2D
+    - iZombieSniperWayPointConfig
+    - iZombieSniperZombieWaveConfig
+    - iZombieSniperZombieWaveLogicConfig
+    Assembly-CSharp-firstpass:
+    - TAudioAuxFade
+    - TAudioController
+    - TAudioEffectRandom
+    - TAudioLimitTimeAndCount
+    Assembly-CSharp-firstpass.dll:
+    - TAudioController
+    - TUI
+    - TUIAlphaAnim
+    - TUIButtonClick
+    - TUICamera
+    - TUIContainer
+    - TUIControlManager
+    - TUIFontTrueType
+    - TUIMeshManager
+    - TUIMeshSprite
+    - TUIMeshText
+    - TUITexture
+    Assembly-CSharp.dll:
+    - MobileMovieTexture
+    - TUIMove
+    - TUITextureAnim
+    - iZombieSniperCamera
+    - iZombieSniperCartoonUIWin
+    - iZombieSniperGame
+    - iZombieSniperGameUI
+    - iZombieSniperLoadUI
+    - iZombieSniperMenuUI
+    - iZombieSniperPerfabManager
+    - iZombieSniperResultUI
+    - iZombieSniperTruck
+    Unity.2D.Tilemap.Editor.dll:
+    - UnityEditor.Tilemaps.GridPaintingState
+    - UnityEditor.Tilemaps.GridPaletteBrushes
+    - UnityEditor.Tilemaps.GridPalettes
+    - UnityEditor.Tilemaps.SceneViewGridManager
+    - UnityEditor.Tilemaps.SceneViewOpenTilePaletteHelper
+    - UnityEditor.Tilemaps.TileDragAndDropManager
+    - UnityEditor.Tilemaps.TilemapPrefabStageHelper
+    Unity.Rider.Editor.dll:
+    - Packages.Rider.Editor.UnitTesting.CallbackData
+    UnityEditor.TestRunner.dll:
+    - UnityEditor.TestTools.TestRunner.Api.CallbacksHolder
+    - UnityEditor.TestTools.TestRunner.CommandLineTest.RunData
+    - UnityEditor.TestTools.TestRunner.TestListCacheData
+    - UnityEditor.TestTools.TestRunner.TestRun.TestJobDataHolder
+  serializedClasses:
+    Assembly-CSharp-firstpass:
+    - TUIFont/FontCharInfo
+    - TUIFont/FontInfo
+    - TUITexture/FrameInfo
+    - TUITexture/TextureInfo
+  methodsToPreserve: []
+  sceneClasses:
+    Assets/Scenes/Zombies.SceneCartoon.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 23
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 33
+      Script: {instanceID: 0}
+    - Class: 43
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 64
+      Script: {instanceID: 0}
+    - Class: 81
+      Script: {instanceID: 0}
+    - Class: 89
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 20760}
+    - Class: 114
+      Script: {instanceID: 27888}
+    - Class: 114
+      Script: {instanceID: 28282}
+    - Class: 114
+      Script: {instanceID: 28670}
+    - Class: 114
+      Script: {instanceID: 29448}
+    - Class: 114
+      Script: {instanceID: 29544}
+    - Class: 114
+      Script: {instanceID: 30488}
+    - Class: 114
+      Script: {instanceID: 31742}
+    - Class: 114
+      Script: {instanceID: 32016}
+    - Class: 114
+      Script: {instanceID: 32826}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 124
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+    - Class: 328
+      Script: {instanceID: 0}
+    - Class: 850595691
+      Script: {instanceID: 0}
+    Assets/Scenes/Zombies.SceneGame.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 23
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 33
+      Script: {instanceID: 0}
+    - Class: 43
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 64
+      Script: {instanceID: 0}
+    - Class: 74
+      Script: {instanceID: 0}
+    - Class: 81
+      Script: {instanceID: 0}
+    - Class: 82
+      Script: {instanceID: 0}
+    - Class: 83
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 111
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 29142}
+    - Class: 114
+      Script: {instanceID: 31076}
+    - Class: 114
+      Script: {instanceID: 31522}
+    - Class: 114
+      Script: {instanceID: 32082}
+    - Class: 114
+      Script: {instanceID: 33590}
+    - Class: 114
+      Script: {instanceID: 34252}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 124
+      Script: {instanceID: 0}
+    - Class: 137
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+    - Class: 850595691
+      Script: {instanceID: 0}
+    Assets/Scenes/Zombies.SceneLoad.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 23
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 33
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 81
+      Script: {instanceID: 0}
+    - Class: 89
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 20758}
+    - Class: 114
+      Script: {instanceID: 20760}
+    - Class: 114
+      Script: {instanceID: 28282}
+    - Class: 114
+      Script: {instanceID: 28670}
+    - Class: 114
+      Script: {instanceID: 29448}
+    - Class: 114
+      Script: {instanceID: 29544}
+    - Class: 114
+      Script: {instanceID: 30488}
+    - Class: 114
+      Script: {instanceID: 30626}
+    - Class: 114
+      Script: {instanceID: 31916}
+    - Class: 114
+      Script: {instanceID: 32016}
+    - Class: 114
+      Script: {instanceID: 33242}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 124
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+    - Class: 850595691
+      Script: {instanceID: 0}
+    Assets/Scenes/Zombies.SceneMenu.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 23
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 33
+      Script: {instanceID: 0}
+    - Class: 43
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 49
+      Script: {instanceID: 0}
+    - Class: 54
+      Script: {instanceID: 0}
+    - Class: 64
+      Script: {instanceID: 0}
+    - Class: 65
+      Script: {instanceID: 0}
+    - Class: 74
+      Script: {instanceID: 0}
+    - Class: 81
+      Script: {instanceID: 0}
+    - Class: 82
+      Script: {instanceID: 0}
+    - Class: 83
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 111
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 20760}
+    - Class: 114
+      Script: {instanceID: 20762}
+    - Class: 114
+      Script: {instanceID: 28282}
+    - Class: 114
+      Script: {instanceID: 28670}
+    - Class: 114
+      Script: {instanceID: 28694}
+    - Class: 114
+      Script: {instanceID: 28818}
+    - Class: 114
+      Script: {instanceID: 29448}
+    - Class: 114
+      Script: {instanceID: 29544}
+    - Class: 114
+      Script: {instanceID: 29660}
+    - Class: 114
+      Script: {instanceID: 30234}
+    - Class: 114
+      Script: {instanceID: 30476}
+    - Class: 114
+      Script: {instanceID: 30488}
+    - Class: 114
+      Script: {instanceID: 30506}
+    - Class: 114
+      Script: {instanceID: 30598}
+    - Class: 114
+      Script: {instanceID: 31076}
+    - Class: 114
+      Script: {instanceID: 31420}
+    - Class: 114
+      Script: {instanceID: 31448}
+    - Class: 114
+      Script: {instanceID: 31988}
+    - Class: 114
+      Script: {instanceID: 32016}
+    - Class: 114
+      Script: {instanceID: 32082}
+    - Class: 114
+      Script: {instanceID: 32368}
+    - Class: 114
+      Script: {instanceID: 32410}
+    - Class: 114
+      Script: {instanceID: 32832}
+    - Class: 114
+      Script: {instanceID: 32958}
+    - Class: 114
+      Script: {instanceID: 33814}
+    - Class: 114
+      Script: {instanceID: 34082}
+    - Class: 114
+      Script: {instanceID: 34640}
+    - Class: 114
+      Script: {instanceID: 34652}
+    - Class: 114
+      Script: {instanceID: 34678}
+    - Class: 114
+      Script: {instanceID: 34800}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 124
+      Script: {instanceID: 0}
+    - Class: 136
+      Script: {instanceID: 0}
+    - Class: 137
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 169
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+    - Class: 850595691
+      Script: {instanceID: 0}
+    Assets/Scenes/Zombies.SceneResult.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 23
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 33
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 81
+      Script: {instanceID: 0}
+    - Class: 89
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 20758}
+    - Class: 114
+      Script: {instanceID: 20760}
+    - Class: 114
+      Script: {instanceID: 20762}
+    - Class: 114
+      Script: {instanceID: 28282}
+    - Class: 114
+      Script: {instanceID: 28426}
+    - Class: 114
+      Script: {instanceID: 28670}
+    - Class: 114
+      Script: {instanceID: 29448}
+    - Class: 114
+      Script: {instanceID: 29544}
+    - Class: 114
+      Script: {instanceID: 30488}
+    - Class: 114
+      Script: {instanceID: 31742}
+    - Class: 114
+      Script: {instanceID: 32016}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 124
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+    - Class: 850595691
+      Script: {instanceID: 0}
+  scriptHashData:
+  - hash:
+      serializedVersion: 2
+      Hash: da4b8035abd5c91db668e2c3af048b3d
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: ImageEffectTest
+  - hash:
+      serializedVersion: 2
+      Hash: 456b25ae27fcd40d1802bfaa0bfe4c3f
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: SpriteMesh
+  - hash:
+      serializedVersion: 2
+      Hash: a42604d62947dbbb848af045901c9feb
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: ImageEffectBase
+  - hash:
+      serializedVersion: 2
+      Hash: df20bd0ebd505ee0c345b2159e80fa41
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIButtonBase
+  - hash:
+      serializedVersion: 2
+      Hash: a4e2fb99779737a5c6b20de7ce6a1f19
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIFade
+  - hash:
+      serializedVersion: 2
+      Hash: 409c87fbda655ad664ac220febe50a06
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIContainer
+  - hash:
+      serializedVersion: 2
+      Hash: dc0a87494351148ef8ad1364e1d02c7f
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIMeshSprite
+  - hash:
+      serializedVersion: 2
+      Hash: c13d5552cc898f1df491ea6dce1ecb3f
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIMeshText
+  - hash:
+      serializedVersion: 2
+      Hash: 06afbea5b4361d18740faf6de4eeba20
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIRotAnim
+  - hash:
+      serializedVersion: 2
+      Hash: 2346d4025813636b2ef98b6660c086b4
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: UIMesh
+  - hash:
+      serializedVersion: 2
+      Hash: 1af5125a731282daff8fba1b1a03d1bd
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: UIManager
+  - hash:
+      serializedVersion: 2
+      Hash: e97499c062f036bf81497d383663657f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: FrameCounter
+  - hash:
+      serializedVersion: 2
+      Hash: 4178351fd3a58f346d5d49ef50829ed3
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperCartoonUIWin
+  - hash:
+      serializedVersion: 2
+      Hash: b138426ad90937288fafc4b7f47dfe5d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CMoveStand
+  - hash:
+      serializedVersion: 2
+      Hash: 74734f03585164b06b69607bbaf2574c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperShopUI
+  - hash:
+      serializedVersion: 2
+      Hash: b2d2a01a2a85d9ed12e80cb33a9a6044
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: AnimationTrack
+  - hash:
+      serializedVersion: 2
+      Hash: 887aa2dabe7274cbc65009c1d5b782d4
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CMoveBase
+  - hash:
+      serializedVersion: 2
+      Hash: eb3689ba55543e2ebdd1aed67d41538a
+    assemblyName: UnityEngine.XR.LegacyInputHelpers
+    namespaceName: UnityEngine.XR.LegacyInputHelpers
+    className: TransitionArmModel
+  - hash:
+      serializedVersion: 2
+      Hash: 42192f5e950f09978986994e19d2bd78
+    assemblyName: UnityEngine.Purchasing.Stores
+    namespaceName: UnityEngine.Purchasing
+    className: LifecycleNotifier
+  - hash:
+      serializedVersion: 2
+      Hash: fef7b1de2fd1557ad8228e9840b78b9c
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TextMeshProUGUI
+  - hash:
+      serializedVersion: 2
+      Hash: e8d390bd9ecacc453a7500b90d0c0292
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.EventSystems
+    className: Physics2DRaycaster
+  - hash:
+      serializedVersion: 2
+      Hash: e8c791d5c5aa49af3bff92c712bf2066
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Test
+  - hash:
+      serializedVersion: 2
+      Hash: c9eaba1367498e6a96a7dd3f3f7840e4
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: PathRectMaker
+  - hash:
+      serializedVersion: 2
+      Hash: d54ee3824644622807caaea1faa53814
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperContainerAnimEvent
+  - hash:
+      serializedVersion: 2
+      Hash: 46b1fe57286590e90fe43811beb2fc57
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUITexture
+  - hash:
+      serializedVersion: 2
+      Hash: 40bdadcd1cc14ab9d74347f31c1d4dd2
+    assemblyName: UnityEngine.XR.LegacyInputHelpers
+    namespaceName: UnityEngine.XR.LegacyInputHelpers
+    className: ArmModel
+  - hash:
+      serializedVersion: 2
+      Hash: 5a4aa2850fe11587f47e34c270c7fd22
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: GraphicRaycaster
+  - hash:
+      serializedVersion: 2
+      Hash: d69f5a8752c9012fdcc74cea68abe291
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: HttpManager
+  - hash:
+      serializedVersion: 2
+      Hash: c578e54450d120866a9360ebcf1e357b
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: UIHelper
+  - hash:
+      serializedVersion: 2
+      Hash: 89d77167ec79074c1b5cd21a04ef9841
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperResultUI
+  - hash:
+      serializedVersion: 2
+      Hash: 0d747ec795ab2152db7f0cf9c5cef80b
+    assemblyName: Unity.Services.Analytics
+    namespaceName: Unity.Services.Analytics
+    className: AnalyticsContainer
+  - hash:
+      serializedVersion: 2
+      Hash: e7e95903ca66d58e1a7cbd71f824e16d
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_SubMeshUI
+  - hash:
+      serializedVersion: 2
+      Hash: 5fa48c132d08172ee7145d09149d7b37
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: AnimFrame_ZombieNormal
+  - hash:
+      serializedVersion: 2
+      Hash: 174fe9be2a49a431d500784d484941b0
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: PathPointMover
+  - hash:
+      serializedVersion: 2
+      Hash: febcfbf0a0d85e37808a3740e3c2c6fa
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: MarkerTrack
+  - hash:
+      serializedVersion: 2
+      Hash: 6b982fe3aee3262352674900edab7d9b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: PathRectMaker1
+  - hash:
+      serializedVersion: 2
+      Hash: b813a24bf3001dc45d42fbce95af95df
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIMeshManager
+  - hash:
+      serializedVersion: 2
+      Hash: 72ccbb5f1191587349a8f443858a809f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperRocket
+  - hash:
+      serializedVersion: 2
+      Hash: 55060a7bf226ac385ce19ebd450f199f
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UIElements
+    className: PanelRaycaster
+  - hash:
+      serializedVersion: 2
+      Hash: 1a72c6819d761b17a2a62167220de9aa
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: player
+  - hash:
+      serializedVersion: 2
+      Hash: bc5a5ebdd7373f4c719cd783d8399c2d
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: Sprite2DManager
+  - hash:
+      serializedVersion: 2
+      Hash: 59bfbbeff835abe994815a5e35d29821
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperHelpUI
+  - hash:
+      serializedVersion: 2
+      Hash: 1ee91da1031239de289f91a745768850
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperAC130
+  - hash:
+      serializedVersion: 2
+      Hash: 510caf9dabe1038e402fac0c5744f256
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperZone
+  - hash:
+      serializedVersion: 2
+      Hash: 682dfc653b22feea53b38adb3bc66414
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: SignalReceiver
+  - hash:
+      serializedVersion: 2
+      Hash: bfa9d6dfbc3c74a843a3b197bdcc6639
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_Settings
+  - hash:
+      serializedVersion: 2
+      Hash: 9dd54ce33440072d6692a67e0c384ad1
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: GroupTrack
+  - hash:
+      serializedVersion: 2
+      Hash: 5a8dc59e0a4aafafe442a9a28610dd90
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: AnimFrame_ZombieSwat
+  - hash:
+      serializedVersion: 2
+      Hash: 6e67483b6e586a9fc33209e3b513244f
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIButtonSelectGroup
+  - hash:
+      serializedVersion: 2
+      Hash: 20a120e55ad3ab65556328d5fd8309dd
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Outline
+  - hash:
+      serializedVersion: 2
+      Hash: 6f10c090459225c8eb88eab1eeacac28
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CMoveGo
+  - hash:
+      serializedVersion: 2
+      Hash: 01d181834f39aa9a9015c86e97a609c1
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIRect
+  - hash:
+      serializedVersion: 2
+      Hash: 1553f209ae0b2d5d3a35685fca55f9c3
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_ScrollbarEventHandler
+  - hash:
+      serializedVersion: 2
+      Hash: b2aec702186477875e1e1a902cc95b0f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: TrinitiMeshClip
+  - hash:
+      serializedVersion: 2
+      Hash: a9548d746beb1ab835374d2c7d8ff8f0
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperGame
+  - hash:
+      serializedVersion: 2
+      Hash: 522d1dac9d29094a19294940c1594585
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIMeshSpriteClip
+  - hash:
+      serializedVersion: 2
+      Hash: 1a680d9a08de79b0d2c779e78c9843b4
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: RectMask2D
+  - hash:
+      serializedVersion: 2
+      Hash: e1f0b9d84c7d3e0b03da37afc0666f09
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIScaleAnim
+  - hash:
+      serializedVersion: 2
+      Hash: e6ee7dccba41ae87d10e3d922c6cb71c
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_InputField
+  - hash:
+      serializedVersion: 2
+      Hash: 53e329840e6d03aebec76623c3b054db
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Slider
+  - hash:
+      serializedVersion: 2
+      Hash: 7e9c81974fe2284e64c59125d7d039ee
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: TestMobileTexture
+  - hash:
+      serializedVersion: 2
+      Hash: f7bb8a2f3e0cbb647937a5896db30f5a
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIBlock
+  - hash:
+      serializedVersion: 2
+      Hash: 97533434b8bfaeb8e33775ddf3b55ad1
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperEffectManager
+  - hash:
+      serializedVersion: 2
+      Hash: 790376a86b9e72a9a8c105c1f2397f29
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIFontTrueType
+  - hash:
+      serializedVersion: 2
+      Hash: 83447eb14ba5f9222c0f703aabb89c38
+    assemblyName: UnityEngine.XR.LegacyInputHelpers
+    namespaceName: UnityEngine.XR.LegacyInputHelpers
+    className: SwingArmModel
+  - hash:
+      serializedVersion: 2
+      Hash: dd9dda1dfd39e605c49e72003342ef5d
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Image
+  - hash:
+      serializedVersion: 2
+      Hash: ead500945848b306227f8ba3e3597f31
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: TrinitiMeshAnimation
+  - hash:
+      serializedVersion: 2
+      Hash: 75993fe6e9b03cebdc6bc4090bdf65fb
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUI
+  - hash:
+      serializedVersion: 2
+      Hash: 118dac2907b14eaaee18f2f49c61d56c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperKillZombie
+  - hash:
+      serializedVersion: 2
+      Hash: f2a297f6c33db24a7732f2f4e568d3b7
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TAudioEffectRandom
+  - hash:
+      serializedVersion: 2
+      Hash: 33f160a5c07e580c29aba2bd1e4db811
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: HorizontalLayoutGroup
+  - hash:
+      serializedVersion: 2
+      Hash: 4e008b52f27219d79ff3a6d37af6d8e9
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIButtonSelectGroupEx
+  - hash:
+      serializedVersion: 2
+      Hash: bc5984191bcab6e636b5383fa358b2a8
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: MeshAnimation
+  - hash:
+      serializedVersion: 2
+      Hash: fc6a88870d53f2f422de071092620ff3
+    assemblyName: UnityEngine.Purchasing.Stores
+    namespaceName: UnityEngine.Purchasing
+    className: UIFakeStoreWindow
+  - hash:
+      serializedVersion: 2
+      Hash: 765f046cc9a569357bbb44473131bd44
+    assemblyName: Unity.Analytics.DataPrivacy
+    namespaceName: UnityEngine.Analytics
+    className: DataPrivacyButton
+  - hash:
+      serializedVersion: 2
+      Hash: ff76cf6cf52b4db7b95af6ffadca9288
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: SignalEmitter
+  - hash:
+      serializedVersion: 2
+      Hash: ae49497d8f85ce4a3d700a19e94aeb09
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: MeshAnimationClip
+  - hash:
+      serializedVersion: 2
+      Hash: e987953190eb4c12cf19df790566dc2c
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.EventSystems
+    className: EventSystem
+  - hash:
+      serializedVersion: 2
+      Hash: c6ce86d26b6a52ab7d23077768583d0a
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperIAP
+  - hash:
+      serializedVersion: 2
+      Hash: 99a04798383ed2b8feac822d38713fe8
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIFlex
+  - hash:
+      serializedVersion: 2
+      Hash: 0b63f6d3335e11939ce8790b904c8691
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: ActivationPlayableAsset
+  - hash:
+      serializedVersion: 2
+      Hash: a47182e2cc4ad3e76939204f5ef61278
+    assemblyName: UnityEngine.XR.LegacyInputHelpers
+    namespaceName: UnityEditor.XR.LegacyInputHelpers
+    className: CameraOffset
+  - hash:
+      serializedVersion: 2
+      Hash: a8b03dcc7fd58fb9c323eeac1cecc09a
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: TUIScript
+  - hash:
+      serializedVersion: 2
+      Hash: 33656f83bb0079184b2206a69690ec46
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: AspectRatioFitter
+  - hash:
+      serializedVersion: 2
+      Hash: 9104447b683bf70406fa01f12ecb564a
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.EventSystems
+    className: StandaloneInputModule
+  - hash:
+      serializedVersion: 2
+      Hash: fdb31bde545694456f989d4beaaa90db
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperBullet
+  - hash:
+      serializedVersion: 2
+      Hash: d109ee8fc169e942f2d6923b59e4b6f1
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIControlImpl
+  - hash:
+      serializedVersion: 2
+      Hash: c1963cda4a9b8d4900999fe5cb188480
+    assemblyName: Unity.Services.Core.Components
+    namespaceName: Unity.Services.Core.Components
+    className: ServicesInitialization
+  - hash:
+      serializedVersion: 2
+      Hash: 6829c66de4f26b8cbb8c1d554c11d628
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperLocalNotification
+  - hash:
+      serializedVersion: 2
+      Hash: 4b6a579165e11bba1b273cd46a4aacc8
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: TrinitiModelAnimation
+  - hash:
+      serializedVersion: 2
+      Hash: 915204dac8acad99f076d6e72ada0a0f
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Button
+  - hash:
+      serializedVersion: 2
+      Hash: 32905a3d8f686564245d7727fc27a512
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperGunConfig
+  - hash:
+      serializedVersion: 2
+      Hash: 8067918c0db7d1aef23fdc05535d08b3
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIControlManager
+  - hash:
+      serializedVersion: 2
+      Hash: 09eb40498d0fe9068513d3df893f2242
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CBillBoard
+  - hash:
+      serializedVersion: 2
+      Hash: 814b00ad53f548f079b99ed649e65bbb
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: SpriteCamera
+  - hash:
+      serializedVersion: 2
+      Hash: 4663ce278bf334bc7cb334ea8061129e
+    assemblyName: Unity.AI.Navigation
+    namespaceName: Unity.AI.Navigation
+    className: NavMeshModifierVolume
+  - hash:
+      serializedVersion: 2
+      Hash: b2c4b8cd01a3ce7b22a8d1974dfc5dba
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperCreditsUI
+  - hash:
+      serializedVersion: 2
+      Hash: ff4b72c087a81654e7e3a0604e45e341
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperZombieWaveLogicConfig
+  - hash:
+      serializedVersion: 2
+      Hash: df66e79c87db9217212e86106678e251
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIFontImage
+  - hash:
+      serializedVersion: 2
+      Hash: 3a687d5e3c61cd8d066ed9b5939c1284
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperLoadUI
+  - hash:
+      serializedVersion: 2
+      Hash: a1f6f9d2a8b717c5657f7c5fb697cb6f
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TAudioEffectSequence
+  - hash:
+      serializedVersion: 2
+      Hash: afb7b65d28d5a7423e69a1b076be0064
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: PositionAsUV1
+  - hash:
+      serializedVersion: 2
+      Hash: 4728e3d21cc2a12e391e71ec9b7eed0b
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: SignalTrack
+  - hash:
+      serializedVersion: 2
+      Hash: d0392b7f3f52d5af537ade186b4f51f1
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: ControlTrack
+  - hash:
+      serializedVersion: 2
+      Hash: c43c093c471d123790625f15e56e9ae5
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: AnimFrame_ZombieNurse
+  - hash:
+      serializedVersion: 2
+      Hash: 3b5263a98bcc71d9a9d1d78a31b34ced
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_SelectionCaret
+  - hash:
+      serializedVersion: 2
+      Hash: d41ab9b5ea92474f9c0a6937a0607ce1
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: ContentSizeFitter
+  - hash:
+      serializedVersion: 2
+      Hash: 8ebde6782377bca5d3ff29719a08a07c
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TAudioEffectTogether
+  - hash:
+      serializedVersion: 2
+      Hash: 71b199a39cac89eea2c589806986c259
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: PathManager
+  - hash:
+      serializedVersion: 2
+      Hash: 51b80d3734ea86b38e3101db98029e15
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: AnimationPlayableAsset
+  - hash:
+      serializedVersion: 2
+      Hash: 0151cbcbc7cdc6a1c4ea0efc96d58726
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperNpcManager
+  - hash:
+      serializedVersion: 2
+      Hash: c808b22c3da37a0d9ec6a14e8c41f6fe
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperPerfabManager
+  - hash:
+      serializedVersion: 2
+      Hash: 47719a2a58f35551a86e12ed062cb45d
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIButtonSlider
+  - hash:
+      serializedVersion: 2
+      Hash: 423a204f105739da55558e8e0d136a67
+    assemblyName: Unity.AI.Navigation
+    namespaceName: Unity.AI.Navigation
+    className: NavMeshModifier
+  - hash:
+      serializedVersion: 2
+      Hash: 8bbce9932f67ad8e7f4eefec87800f94
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TextContainer
+  - hash:
+      serializedVersion: 2
+      Hash: 4cb897f884480d23356325734d7c5e13
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieWayPoint
+  - hash:
+      serializedVersion: 2
+      Hash: 7bb32d6e4c7614a97d9723ce7e26588c
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: BasicPlayableBehaviour
+  - hash:
+      serializedVersion: 2
+      Hash: d0cdd713f9bf4e6a625d9e7804deca42
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.EventSystems
+    className: EventTrigger
+  - hash:
+      serializedVersion: 2
+      Hash: dde365ed306119d5c0992ad9a18a9f92
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIMeshSpriteCull
+  - hash:
+      serializedVersion: 2
+      Hash: 567eb87b7d1edf4881a883f017c64ebf
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIControl
+  - hash:
+      serializedVersion: 2
+      Hash: 4d16ae87db17b15fb96284633df9d8b2
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperDataCollect
+  - hash:
+      serializedVersion: 2
+      Hash: 04b6685b6f724c0d6024e6b6f96c8202
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: TimelineAsset
+  - hash:
+      serializedVersion: 2
+      Hash: 162b1ada571095a9c8f3cebd27e0bd28
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIMeshTextClip
+  - hash:
+      serializedVersion: 2
+      Hash: 23753ba6765e33f4e710d32a695e5018
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CPathPara
+  - hash:
+      serializedVersion: 2
+      Hash: e9c9823bd8ad5c1f906b6b5b4a4801b6
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIButtonPush
+  - hash:
+      serializedVersion: 2
+      Hash: 9fe19cc3cf4c412f5dae66dbf96c9f41
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ModelAnimation
+  - hash:
+      serializedVersion: 2
+      Hash: d1c486fa740f7457498b6b5135829998
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperGridInfoConfig
+  - hash:
+      serializedVersion: 2
+      Hash: 990a5c35cf3d8ce00ea43234a720eec8
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperTexture2D
+  - hash:
+      serializedVersion: 2
+      Hash: 5874b789cd9832847c61ebfa803213af
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UIElements
+    className: PanelEventHandler
+  - hash:
+      serializedVersion: 2
+      Hash: 0507b7be094e8a3d5035d0de31d77b3c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperGameUI
+  - hash:
+      serializedVersion: 2
+      Hash: 03507cff35fbe5519844699c0309146d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: RunForward
+  - hash:
+      serializedVersion: 2
+      Hash: faa2e94e9ce4fd20c72d5f7123e27163
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperGameShop
+  - hash:
+      serializedVersion: 2
+      Hash: e158a9ebb713f25aafb849229c953280
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CustomBase
+  - hash:
+      serializedVersion: 2
+      Hash: 5ebc58ec194dd44630b25fcc270ad4af
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Dropdown
+  - hash:
+      serializedVersion: 2
+      Hash: 2b6617be56ab29f963f8fcfb2226b8ac
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CRect
+  - hash:
+      serializedVersion: 2
+      Hash: 8fd122cea12416580385874aea75b9e3
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIMesh
+  - hash:
+      serializedVersion: 2
+      Hash: a3901985eb076c1c9b7562fca82ca3e0
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: SignalAsset
+  - hash:
+      serializedVersion: 2
+      Hash: dbdd67158bcc6631c70f5d834eb0bd1c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperNightVision
+  - hash:
+      serializedVersion: 2
+      Hash: e4b8fe227fc3608b24b077a640d679d5
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIButtonClick
+  - hash:
+      serializedVersion: 2
+      Hash: 6466b5520e80ff7cdbd2946c174eb0df
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperIAPUI
+  - hash:
+      serializedVersion: 2
+      Hash: f295412bc00b58b9095a71e9764cc886
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: AudioTrack
+  - hash:
+      serializedVersion: 2
+      Hash: 8e6dc3d79712ca4934f6d50c80f010b1
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_SpriteAnimator
+  - hash:
+      serializedVersion: 2
+      Hash: cf32d98954e63b8e30e9334b152e9b8e
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.EventSystems
+    className: BaseInput
+  - hash:
+      serializedVersion: 2
+      Hash: f4377e63899a90fe81952b1585bd17f8
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CMoveRotate
+  - hash:
+      serializedVersion: 2
+      Hash: e43bf7428230c7034d0db92c2eee350b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: TUIMove
+  - hash:
+      serializedVersion: 2
+      Hash: b5007673bbbdb9d12597a1d8201370f5
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Text
+  - hash:
+      serializedVersion: 2
+      Hash: 8d28b1969b80d8cb00b4a3bde23a8436
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIRotate
+  - hash:
+      serializedVersion: 2
+      Hash: d49ab30603708b0bb23d3ad40b41d359
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIAlphaAnim
+  - hash:
+      serializedVersion: 2
+      Hash: 07bc9892e96d5f534d103bc7b029471c
+    assemblyName: UnityEngine.Purchasing.Codeless
+    namespaceName: UnityEngine.Purchasing
+    className: IAPButton
+  - hash:
+      serializedVersion: 2
+      Hash: cdd42e31bc4ed4b3d39d742a2bda5f45
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUICamera
+  - hash:
+      serializedVersion: 2
+      Hash: d5cd7f207e91ca8336c65a577a6fb2a0
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: ScrollRect
+  - hash:
+      serializedVersion: 2
+      Hash: fd9fcb0bb0071584f95b87b52cfc10e7
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TAudioController
+  - hash:
+      serializedVersion: 2
+      Hash: 4188bdcec3bea39da52412cd5949d291
+    assemblyName: UnityEngine.Purchasing.Codeless
+    namespaceName: UnityEngine.Purchasing
+    className: IAPListener
+  - hash:
+      serializedVersion: 2
+      Hash: 8dff8e9853297d341afa0c11f9091b59
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: LayoutElement
+  - hash:
+      serializedVersion: 2
+      Hash: 00bbd9db8634496d079d17711b2ff7c4
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Selectable
+  - hash:
+      serializedVersion: 2
+      Hash: 7a12a5668b48602b58ef60c2bfc58f76
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIScaleAnimLoading
+  - hash:
+      serializedVersion: 2
+      Hash: 6bd39c8468d36d3362428cc5c6796911
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: PathSingleMaker
+  - hash:
+      serializedVersion: 2
+      Hash: fb79e95da8891fc7ac6c36ca6967af23
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: ActivationTrack
+  - hash:
+      serializedVersion: 2
+      Hash: 8dc40a01667ca02b3354a4e7a61be082
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: GridLayoutGroup
+  - hash:
+      serializedVersion: 2
+      Hash: 2acd1f1f34e8986ac00d6420094db9e4
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperOptionUI
+  - hash:
+      serializedVersion: 2
+      Hash: 0ed25e2201df06cb960827b93498ffa0
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperIconConfig
+  - hash:
+      serializedVersion: 2
+      Hash: 6a2e665beaea7707d7bde01ebac0e352
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: AutoDestruct
+  - hash:
+      serializedVersion: 2
+      Hash: c972f230f95af506063aa019f7c6ad01
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperShadow
+  - hash:
+      serializedVersion: 2
+      Hash: 94d12ee108433ce53a843b97fd1286f4
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIMoveAnim
+  - hash:
+      serializedVersion: 2
+      Hash: 3706f4699903828a022f53c8c79c76b3
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIButtonSelect
+  - hash:
+      serializedVersion: 2
+      Hash: 4878e735441f4041539853759559c86f
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: VerticalLayoutGroup
+  - hash:
+      serializedVersion: 2
+      Hash: e1efa880139007e14b5a1c121620b204
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: PathPointMaker
+  - hash:
+      serializedVersion: 2
+      Hash: 8d5318ed8488b1fe17c08044ce1b8309
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_StyleSheet
+  - hash:
+      serializedVersion: 2
+      Hash: e18dfd2b913b09fbbb2405165a2e6a44
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_Dropdown
+  - hash:
+      serializedVersion: 2
+      Hash: 88e59362b66c2d075fc7e539ea4a3be3
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperBunker
+  - hash:
+      serializedVersion: 2
+      Hash: c0cb426e3a58effe5777f1dec6533320
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperWeaponManager
+  - hash:
+      serializedVersion: 2
+      Hash: 185e7bacfbbc5defefa609c70f7ff4ce
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_ColorGradient
+  - hash:
+      serializedVersion: 2
+      Hash: a4ba242ad7c19ed77c775b388363e75c
+    assemblyName: Unity.AI.Navigation
+    namespaceName: Unity.AI.Navigation
+    className: NavMeshLink
+  - hash:
+      serializedVersion: 2
+      Hash: 7d1c10438cd92f64c4d6b10e920a2189
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CRectPara
+  - hash:
+      serializedVersion: 2
+      Hash: 10399b4e44f874d68a2dad01fa7b8c30
+    assemblyName: Unity.AI.Navigation
+    namespaceName: Unity.AI.Navigation
+    className: NavMeshSurface
+  - hash:
+      serializedVersion: 2
+      Hash: e951420e0f22ac9ffc0ab78f4363fb73
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: MobileMovieTexture
+  - hash:
+      serializedVersion: 2
+      Hash: 2138d398a590c3ce585018617d27243d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iMovieAudio
+  - hash:
+      serializedVersion: 2
+      Hash: 540882762544409cc4530e60db00e951
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: CanvasScaler
+  - hash:
+      serializedVersion: 2
+      Hash: b78dea35662eca892c47b38c3c373ea2
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: AssetStream
+  - hash:
+      serializedVersion: 2
+      Hash: 6c0991dca6b3db3fca749d71a324d5d5
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperReadyUI
+  - hash:
+      serializedVersion: 2
+      Hash: 2ab37dda31edd2d03e67d5482eb08398
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperTruckAnimEvent
+  - hash:
+      serializedVersion: 2
+      Hash: 8ee58e57a3f41236a6a55b2f711a49e1
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperZombieWaveConfig
+  - hash:
+      serializedVersion: 2
+      Hash: 812fc886b8910f81ef908849fae31e59
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperMarketAnimEvent
+  - hash:
+      serializedVersion: 2
+      Hash: eb7c4c3548cec3577371f4964e4c3006
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperMove
+  - hash:
+      serializedVersion: 2
+      Hash: 28fd3d045acc780719a17f02073eb448
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: InputField
+  - hash:
+      serializedVersion: 2
+      Hash: 270a31c557a98e0091cdc028cf352a3e
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: TUITextureAnim
+  - hash:
+      serializedVersion: 2
+      Hash: 2b2656704669c7046f21d49a3b22059b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperSoundManager
+  - hash:
+      serializedVersion: 2
+      Hash: 8126a4054e0af94d9b9f1de5b835902d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperThrowMine
+  - hash:
+      serializedVersion: 2
+      Hash: 78ee0f1e7fcec7f845e8f18bbc2af11e
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: VideoScript
+  - hash:
+      serializedVersion: 2
+      Hash: 87ed82eaad52220475f45cf44c348641
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: TrinitiSerializeSkinMesh2MeshScript
+  - hash:
+      serializedVersion: 2
+      Hash: 4fcf0bb4aff1d14a1dfcdedc4b07bd05
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.EventSystems
+    className: TouchInputModule
+  - hash:
+      serializedVersion: 2
+      Hash: 8703b6ae2b0eefd9dafbc44d8d333fb1
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Shadow
+  - hash:
+      serializedVersion: 2
+      Hash: 1ab136900c0edaeeb49424c852595030
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: RawImage
+  - hash:
+      serializedVersion: 2
+      Hash: 47958bb80e72a31e847e7fe55aa109b4
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniper3DCamera
+  - hash:
+      serializedVersion: 2
+      Hash: d382a9ec908ecb89e89510f5138ebace
+    assemblyName: UnityEngine.Purchasing.Codeless
+    namespaceName: UnityEngine.Purchasing
+    className: CodelessIAPButton
+  - hash:
+      serializedVersion: 2
+      Hash: b71c4b6db11d78bf281cf8961c136397
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperCamera
+  - hash:
+      serializedVersion: 2
+      Hash: 2a842d026aaadab8920c95fa6801448f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperCartoonUI
+  - hash:
+      serializedVersion: 2
+      Hash: b747f5d40674055dd70e18552f1b0447
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Mask
+  - hash:
+      serializedVersion: 2
+      Hash: 7053e305cdc1eb560f4c3be49d3b5136
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.EventSystems
+    className: PhysicsRaycaster
+  - hash:
+      serializedVersion: 2
+      Hash: e5f9868e485ac5248f96a3be584a5e4a
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: ControlPlayableAsset
+  - hash:
+      serializedVersion: 2
+      Hash: 84b4a9539e61b00baa9e811b810874e3
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperMapUI
+  - hash:
+      serializedVersion: 2
+      Hash: 810e3c228b295cc60c4de2cdd94b18cb
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_SpriteAsset
+  - hash:
+      serializedVersion: 2
+      Hash: e6b258489c88376c5869946b2735e7e5
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_FontAsset
+  - hash:
+      serializedVersion: 2
+      Hash: 0208103cc9e8262121eb3223785436f5
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: AnimFrame_ZombiePolice
+  - hash:
+      serializedVersion: 2
+      Hash: 1fa7b7aef612fa6ca4e0219c514eccbc
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: TrinitiModelAnimation_A
+  - hash:
+      serializedVersion: 2
+      Hash: e081e91670555e1fcf4a388454e51cd3
+    assemblyName: UnityEngine.Purchasing.Stores
+    namespaceName: UnityEngine.Purchasing.Extension
+    className: UnityUtil
+  - hash:
+      serializedVersion: 2
+      Hash: 2ee75f0329956d358af6cfeff2b8cfc9
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperMenuUI
+  - hash:
+      serializedVersion: 2
+      Hash: 6a0b5b415c00f783202fd1ae2d556cb2
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: AudioPlayableAsset
+  - hash:
+      serializedVersion: 2
+      Hash: d469b0611e05a9453e75381187493e3a
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIFont
+  - hash:
+      serializedVersion: 2
+      Hash: 15815a647deb80d61747c02223b1e1fe
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIMove
+  - hash:
+      serializedVersion: 2
+      Hash: 999ec126b5cbe7a9728c32f41b049731
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TextMeshPro
+  - hash:
+      serializedVersion: 2
+      Hash: 8104d92574fe5aa6770fdd906b1da891
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperAnimEvent
+  - hash:
+      serializedVersion: 2
+      Hash: 848de7d1503190bc49f69730fe207653
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ModelInfo
+  - hash:
+      serializedVersion: 2
+      Hash: 10c17b309bdca62b4d7fbaf113ed4ca0
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Toggle
+  - hash:
+      serializedVersion: 2
+      Hash: feacd64478efbcd75adc26e56e6c3b3b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperTruck
+  - hash:
+      serializedVersion: 2
+      Hash: 13f262cc0741566a7ab72682984bc3e1
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_SubMesh
+  - hash:
+      serializedVersion: 2
+      Hash: 8471dbbb1f52b735d07aded493cfcd95
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIZoom
+  - hash:
+      serializedVersion: 2
+      Hash: aefcc789b98b832d08432dbb1ccc15bb
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CSinglePara
+  - hash:
+      serializedVersion: 2
+      Hash: a1ac4c50e55874de16eee3db71aa9784
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: ToggleGroup
+  - hash:
+      serializedVersion: 2
+      Hash: 1dc0467bf1e252840c708f27c7a12ecf
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: GizmosShow
+  - hash:
+      serializedVersion: 2
+      Hash: 9a0a476f649af490d5c8f52a30b3809c
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TUIScroll
+  - hash:
+      serializedVersion: 2
+      Hash: 26bb4cb32840f8f48ea45ae5cdfad20f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperAlphaDisappear
+  - hash:
+      serializedVersion: 2
+      Hash: ea9d1bbecf9dbe047e2d6a13a668c458
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TAudioAuxFade
+  - hash:
+      serializedVersion: 2
+      Hash: ce8d784b642b5daee6faa1470b342054
+    assemblyName: Assembly-CSharp-firstpass
+    namespaceName: 
+    className: TAudioLimitTimeAndCount
+  - hash:
+      serializedVersion: 2
+      Hash: a90f6a00b23520788be7d89ee3b0773d
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Scrollbar
+  - hash:
+      serializedVersion: 2
+      Hash: f2305da2400dfe6f069770a1a63f0f7c
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: PlayableTrack
+  - hash:
+      serializedVersion: 2
+      Hash: c45197afe020a574b2b66428f7ad733d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: RunAndDie
+  - hash:
+      serializedVersion: 2
+      Hash: 67f2e533bbfe68206e21fd8cf233561c
+    assemblyName: UnityEngine.SpatialTracking
+    namespaceName: UnityEngine.SpatialTracking
+    className: TrackedPoseDriver
+  - hash:
+      serializedVersion: 2
+      Hash: 140299b580655ea426ae7a036b2ca0e8
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: iZombieSniperWayPointConfig
+  platform: 19
+  scenePathNames:
+  - Assets/Scenes/Zombies.SceneMenu.unity
+  - Assets/Scenes/Zombies.SceneCartoon.unity
+  - Assets/Scenes/Zombies.SceneGame.unity
+  - Assets/Scenes/Zombies.SceneLoad.unity
+  - Assets/Scenes/Zombies.SceneResult.unity
+  playerPath: "C:/Users/Tareq/Downloads/Mini Heroes Fuck you/\u53BB\u4F60\u7684.exe"

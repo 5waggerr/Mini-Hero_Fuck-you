@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WeaponInfoBase>
+  <Item id="8" type="1" icon="14" name="M200" desc="" condition="1" condvalue="0" price="0" bulletmax="6" baseSD="80" baseSR="1.5" baseSG="100" baseSZ="15" baseSS="1" baseSW="1" />
+
+  <Item id="19" type="2" icon="9" name="M60E4" desc="" condition="1" condvalue="0" price="0" bulletmax="50" baseSD="25" baseSR="1.5" baseSG="80" baseSZ="30" baseSS="0.2" baseSW="1" />
+
+  <Item id="23" type="3" icon="20" name="RPG-7" desc="" condition="1" condvalue="0" price="5000" bulletmax="1" baseSD="50" baseSR="15" baseSG="100" baseSZ="40" baseSS="1" baseSW="7" />
+</WeaponInfoBase>

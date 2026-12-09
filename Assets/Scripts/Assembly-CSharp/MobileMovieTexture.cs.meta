@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 041f0c0a3f6a955c8f8ffb0fafa1f19e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - m_movieMaterial: {fileID: 2100000, guid: 7c710a792767b31449cd2fc0fa022430, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

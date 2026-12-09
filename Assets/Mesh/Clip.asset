@@ -1,0 +1,540 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &4300000
+Mesh:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Clip
+  m_SubMeshes:
+  - firstByte: 0
+    indexCount: 122
+    isTriStrip: 2
+    triangleCount: 60
+    firstVertex: 0
+    vertexCount: 52
+    localAABB:
+      m_Center: {x: -1.3411045E-07, y: -1.010952, z: 0.025531322}
+      m_Extent: {x: 0.13690846, y: 0.43742508, z: 0.13690886}
+  m_MeshCompression: 0
+  m_IndexBuffer: 080010001b000f0007001a00010018000c000d00040003000300310031002d0017001f00140012001c001600290013002e002e0022002200220020002100230023002600260024002500270027000a000a0009000f0011001a000600180000000d000d0004000400040005000c000e0019000200080008001000100010000b000f000a000a002900290028001c002a001e00330017003200150015002b002b002b002c001d00300016002f001300130016001600160012001d001f002b002d002d00150015003100170017001b001b001b000700190001000c000c0019001900190008001b001b0017001700170014001e001c00
+  m_Skin:
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  m_BindPose:
+  - e00: -1.6291966E-07
+    e01: 0.9999937
+    e02: -0.0035586283
+    e03: 0.67138886
+    e10: -7.6077676E-08
+    e11: 0.0035586283
+    e12: 0.9999937
+    e13: 0.0023892678
+    e20: 1
+    e21: 1.6318936E-07
+    e22: 7.5497425E-08
+    e23: 8.021669E-08
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  m_VertexData:
+    m_CurrentChannels: 59
+    m_VertexCount: 52
+    m_Streams[0]:
+      channelMask: 59
+      offset: 0
+      stride: 56
+      align: 16
+    m_Streams[1]:
+      channelMask: 0
+      offset: 0
+      stride: 0
+      align: 16
+    m_Streams[2]:
+      channelMask: 0
+      offset: 0
+      stride: 0
+      align: 16
+    m_Streams[3]:
+      channelMask: 0
+      offset: 0
+      stride: 0
+      align: 16
+    m_DataSize: 2912
+    _typelessdata: 6049eeb371655bbfb02a183e00000000e7416e3e5df9783f46b24f3fba07443f46b24f3fba07443f981b25345df9783fe7416ebe000080bfab0bfcbd71655bbf1027d13cd9f578bf987c6e3e0000000046b24f3f02b62c3f46b24f3f02b62c3f93786e3ea7f1783f78033cbc000080bf6049eeb371655bbf0dc2c7bd00000000cf416e3e5ef978bf46b24f3f95af143f46b24f3f95af143f4d492a345ef9783fcf416e3e000080bf2c1a8bb3aad212bfe6f4ac3d000000004d819c3b41ff7f3f20b67a3f98d8383f20b67a3f98d8383f0cbe2b3441ff7f3f4f819cbb000080bfc25671bdaad212bf3826d13c41ff7fbfb0759c3b0000000020b67a3f02b62c3f20b67a3f02b62c3f91749c3b6cfd7f3f2704f53b000080bf2c1a8bb3aad212bf2ac308bd0000000001679c3b41ff7fbf20b67a3f0227203f20b67a3f0227203f8f2e3a3441ff7f3f01679c3b000080bfcb5b0fb43cd57ebfb856263e00000000532913beb4577d3fde5a3a3f06ab433fde5a3a3f06ab433fb6e44e34b4577d3f5329133e000080bfc4310cbe3cd57ebf3826d13c7c557dbf786613be00000000de5a3a3f02b62c3fde5a3a3f02b62c3fbf6513be3e547d3f29adca3b000080bfcb5b0fb43cd57ebfe819e4bd000000006a2913beb4577dbfde5a3a3ff6c6133fde5a3a3ff6c6133fffb54f34b3577d3f6a2913be000080bfcfdf5eb46c64b9bf643b863d00000000b0b2e5bb64fe7f3f01bff13e0e22363f01bff13e0e22363fd111273464fe7f3fb0b2e53b000080bf27e323bd6c64b9bf0627d13c64fe7fbfbfade5bb0000000001bff13e02b62c3f01bff13e02b62c3fbfade5bb64fe7f3f4e18ac33000080bfcfdf5eb46c64b9bf58406dbc0000000018ace5bb64fe7fbf01bff13efc49233f01bff13efc49233fbbf6243464fe7f3f18ace5bb000080bf28d973bd54ab33bf1027d13cc8cc73bf952c9c3e000000004260673f02b62c3f4260673f02b62c3f862c9c3eb1cc733fc091e1ba000080bf1afeb7b354ab33bf1636ae3d00000000108c9b3e6fe6733f4260673f309e393f4260673f309e393f297c02346fe6733f108c9bbe000080bf1afeb7b354ab33bf8a450bbd00000000f18b9b3e73e673bf4260673f6a611f3f4260673f6a611f3fbfd2053474e6733ff18b9b3e000080bfb38f2abd59a49bbf1027d13ccdda73bff6d49bbe00000000fc8a1b3f02b62c3ffc8a1b3f02b62c3fa5d49bbe4eda733f3a45823b000080bf0aef35b459a49bbf00f883bc00000000ce6c9bbe6aeb73bffc8a1b3f2a33243ffc8a1b3f2a33243fd33412346aeb733fce6c9bbe000080bf0aef35b459a49bbf8691893d00000000bb6c9bbe6deb733ffc8a1b3fd938353ffc8a1b3fd938353f85f719346deb733fbb6c9b3e000080bf8d0bfc3d71655bbf1027d13cdaf5783f857c6e3e0000000046b24f3f02b62c3f46b24f3f02b62c3f167b6ebe5bf4783f92cce03b0000803fa056713daad212bf3826d13c41ff7f3fe2729c3b0000000020b67a3f02b62c3f20b67a3f02b62c3fc3719cbb6cfd7f3f2704f53b0000803fb2310c3e3cd57ebf3826d13c7b557d3f8e6613be00000000de5a3a3f02b62c3fde5a3a3f02b62c3f9364133e14527d3f5ec927bc0000803fb8e2233d6c64b9bf0627d13c64fe7f3f5cb0e5bb0000000001bff13e02b62c3f01bff13e02b62c3f5cb0e53b64fe7f3f4e18ac330000803ffad8733d54ab33bf1027d13ccacc733f8d2c9c3e000000004260673f02b62c3f4260673f02b62c3f7e2c9cbeb2cc733fa491e1ba0000803f578f2a3d59a49bbf1027d13ccbda733f00d59bbe00000000fc8a1b3f02b62c3ffc8a1b3f02b62c3fafd49b3e4dda733f3a45823b0000803f982aacbd71655bbf8a2bdb3de54731bf94a26c3e60f32e3f46b24f3fde5e383f46b24f3fde5e383fd0ed6e3ecdd7773fb53bbabd000080bf982aacbd71655bbf2f3065bdeb4731bfaca26c3e59f32ebf46b24f3fccb2203f46b24f3fccb2203fac2c813e900e773f0bc0903d000080bfe886bfbd3cd57ebfb6efed3da86934bfdc4711be90f4313fde5a3a3f8430383fde5a3a3f8430383f6dd74abe58ed7a3ff2db49ba000080bfe886bfbd3cd57ebf6a5c85bd946934bfe44711bea4f431bfde5a3a3f7c3e203fde5a3a3f7c3e203f9c4e4cbe29da7a3f0a70153b000080bf7c2aac3d71655bbf8a2bdb3de747313f88a26c3e5ff32e3f46b24f3fde5e383f46b24f3fde5e383f296077be9686773f8f41a8bd0000803f7c2aac3d71655bbf2f3065bded47313f9ca26c3e59f32ebf46b24f3fccb2203f46b24f3fccb2203f30aa7dbed143773f2bce9a3d0000803fc486bf3d3cd57ebfb6efed3da769343feb4711be8ff4313fde5a3a3f8430383fde5a3a3f8430383fc1dc523ebe807a3fd94114bc0000803fc486bf3d3cd57ebf6a5c85bd9269343ff04711bea4f431bfde5a3a3f7c3e203fde5a3a3f7c3e203f4560483ef20c7b3f6e02e8ba0000803f27e323bd6c64b9bf0627d13c00000000000080bf00000000c6b8f23e62b92c3fc6b8f23e62b92c3f0000803f00000000000000000000803fb8e2233d6c64b9bf0627d13c00000000000080bf00000000024c1e3f62b92c3f024c1e3f62b92c3f0000803f00000000000000000000803fcfdf5eb46c64b9bf643b863d00000000000080bf0000000024e90b3fd09c353f24e90b3fd09c353f0000803f00000000000000000000803fcfdf5eb46c64b9bf58406dbc00000000000080bf0000000024e90b3ff0d8233f24e90b3ff0d8233f0000803f00000000000000000000803f2c1a8bb3aad212bf2ac308bd000000000000803f0000000076a70b3f46d1233f76a70b3f46d1233f000080bf00000000548ba12b0000803f2c1a8bb3aad212bfe6f4ac3d000000000000803f0000000076a70b3fc309353f76a70b3fc309353f000080bf00000000548ba12b0000803fa056713daad212bf3826d13c000000000000803f00000000656ff33e826d2c3f656ff33e826d2c3f000080bf00000000e4df90b50000803fc25671bdaad212bf3826d13c000000000000803f000000003c971d3f826d2c3f3c971d3f826d2c3f000080bf00000000e4df90350000803f6049eeb371655bbfb02a183e00000000e7416e3e5df9783f46b24f3fba07443f46b24f3fba07443f981b25345df9783fe7416ebe0000803f1afeb7b354ab33bf1636ae3d00000000108c9b3e6fe6733f4260673f309e393f4260673f309e393f297c02346fe6733f108c9bbe0000803fcb5b0fb43cd57ebfb856263e00000000532913beb4577d3fde5a3a3f06ab433fde5a3a3f06ab433fb6e44e34b4577d3f5329133e0000803fcb5b0fb43cd57ebfe819e4bd000000006a2913beb4577dbfde5a3a3ff6c6133fde5a3a3ff6c6133fffb54f34b3577d3f6a2913be0000803f6049eeb371655bbf0dc2c7bd00000000cf416e3e5ef978bf46b24f3f95af143f46b24f3f95af143f4d492a345ef9783fcf416e3e0000803f0aef35b459a49bbf00f883bc00000000ce6c9bbe6aeb73bffc8a1b3f2a33243ffc8a1b3f2a33243fd33412346aeb733fce6c9bbe0000803f2c1a8bb3aad212bfe6f4ac3d000000004d819c3b41ff7f3f20b67a3f98d8383f20b67a3f98d8383f0cbe2b3441ff7f3f4f819cbb0000803f2c1a8bb3aad212bf2ac308bd0000000001679c3b41ff7fbf20b67a3f0227203f20b67a3f0227203f8f2e3a3441ff7f3f01679c3b0000803f1afeb7b354ab33bf8a450bbd00000000f18b9b3e73e673bf4260673f6a611f3f4260673f6a611f3fbfd2053474e6733ff18b9b3e0000803fcfdf5eb46c64b9bf58406dbc0000000018ace5bb64fe7fbf01bff13efc49233f01bff13efc49233fbbf6243464fe7f3f18ace5bb0000803fcfdf5eb46c64b9bf643b863d00000000b0b2e5bb64fe7f3f01bff13e0e22363f01bff13e0e22363fd111273464fe7f3fb0b2e53b0000803f0aef35b459a49bbf8691893d00000000bb6c9bbe6deb733ffc8a1b3fd938353ffc8a1b3fd938353f85f719346deb733fbb6c9b3e0000803f
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_BindPoses:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_Colors:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+  m_LocalAABB:
+    m_Center: {x: -1.3411045E-07, y: -1.010952, z: 0.025531322}
+    m_Extent: {x: 0.13690846, y: 0.43742508, z: 0.13690886}
+  m_MeshUsageFlags: 0
+  m_MeshOptimized: 1

@@ -1,0 +1,53 @@
+<root>
+	<Zombie>
+		<node id="1" type="1" aitype="2" size="0.4" life="20" movespeed="1.0" atkSpeed="1" damage="1" atkRange="0.8" warnRange="10" freezeTime="0.5"/>
+		<node id="2" type="2" aitype="2" size="0.4" life="20" movespeed="0.9" atkSpeed="1" damage="1" atkRange="0.8" warnRange="10" freezeTime="0.5"/>
+		<node id="3" type="3" aitype="2" size="0.6" life="1500" movespeed="0.8" atkSpeed="0.5" damage="1" atkRange="0.8" warnRange="10" freezeTime="0.3"/>
+		<node id="4" type="4" aitype="2" size="0.8" life="1000" movespeed="0.7" atkSpeed="1" damage="20" atkRange="1.5" warnRange="10" freezeTime="0"/>
+
+
+		<node id="11" type="1" aitype="1" size="0.4" life="20" movespeed="0.8" atkSpeed="1" damage="1" atkRange="0.8" warnRange="10" freezeTime="0.5"/>
+		<node id="21" type="2" aitype="1" size="0.4" life="20" movespeed="0.8" atkSpeed="1" damage="1" atkRange="0.8" warnRange="10" freezeTime="0.5"/>
+		<node id="31" type="3" aitype="1" size="0.6" life="1500" movespeed="0.8" atkSpeed="0.5" damage="1" atkRange="0.8" warnRange="10" freezeTime="0.3"/>
+		<node id="41" type="4" aitype="1" size="0.8" life="1000" movespeed="0.7" atkSpeed="1" damage="10" atkRange="1.5" warnRange="10" freezeTime="0"/>
+
+		
+
+  </Zombie>
+	
+	<ZombieGroup>
+		<Group id="100">
+      <node zombieid="11" time="0" />
+      <node zombieid="1" time="0" />
+		</Group>
+		<Group id="101">
+      <node zombieid="1" time="0" />
+      <node zombieid="11" time="0" />
+		</Group>
+		<Group id="102">
+      <node zombieid="11" time="0" />
+      <node zombieid="6" time="0" />
+      <node zombieid="11" time="0" />
+		</Group>
+		<Group id="103">
+      <node zombieid="11" time="0" />
+      <node zombieid="11" time="0" />
+		</Group>
+
+		<Group id="1">
+      <node zombieid="4" time="0" />
+		</Group>
+
+	</ZombieGroup>
+	
+	<ZombieWave>
+  <node groupid="103" time="0" startzone="50" loop="0" /> 
+  <node groupid="100" time="0" startzone="101" loop="0" /> 
+  <node groupid="102" time="0" startzone="102" loop="0" /> 
+  <node groupid="100" time="0" startzone="103" loop="0" /> 
+  <node groupid="101" time="0" startzone="104" loop="0" /> 
+  <node groupid="100" time="0" startzone="105" loop="0" />
+
+
+	</ZombieWave>
+</root>

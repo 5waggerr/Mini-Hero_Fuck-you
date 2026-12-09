@@ -1,0 +1,1258 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.0/staging' branch; Version is '6000.0.82f1 (2fb0dae735e1) revision 3125466'; Using compiler version '193933523'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Tareq" at "2026-12-08T17:22:57.5824272Z"
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 32651 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-08T17:22:57Z
+
+COMMAND LINE ARGUMENTS:
+D:\Unity\Editors\6000.0.82f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker2
+-projectPath
+D:/unity sources/Mini Hero_Fuck you
+-logFile
+Logs/AssetImportWorker2.log
+-srvPort
+63044
+-parentPid
+27060
+-analyticsCloudUserId
+18968244227595
+-analyticsLocalProjectId
+a662f616d6b0c274bab081f80d4dc6ff
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+b5c581f11d0c93f5181b8f4867fdde8acd0375a7
+-cbmMachineId
+pMwBIT3UR2epI5sFUEQgi2O7qPk=
+-licensingIpc
+LicenseClient-Tareq
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: D:/unity sources/Mini Hero_Fuck you
+D:/unity sources/Mini Hero_Fuck you
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [26428]  Target information:
+
+Player connection [26428]  * "[IP] 192.168.2.3 [Port] 0 [Flags] 2 [Guid] 2106039332 [EditorId] 2106039332 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GMAJ7RS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [26428]  * "[IP] 26.129.34.114 [Port] 0 [Flags] 2 [Guid] 2106039332 [EditorId] 2106039332 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GMAJ7RS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [26428]  * "[IP] 192.168.116.1 [Port] 0 [Flags] 2 [Guid] 2106039332 [EditorId] 2106039332 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GMAJ7RS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [26428]  * "[IP] 192.168.153.1 [Port] 0 [Flags] 2 [Guid] 2106039332 [EditorId] 2106039332 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GMAJ7RS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [26428] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [26428] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 9900, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              b4e3e10846a54a4cbceedcfa7f8cba81
+  Correlation Id:          2c4ae2eee69000ca2eb1653bfacea2da
+  External correlation Id: 8295744536272041403
+  Machine Id:              pMwBIT3UR2epI5sFUEQgi2O7qPk=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Tareq" (connect: 0.00s, validation: 0.00s, handshake: 0.13s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Tareq-notifications" at "2026-12-08T17:22:57.7102623Z"
+[Licensing::Module] Licensing Background thread has ended after 0.13s
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 130.93 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.82f1 (2fb0dae735e1)
+[Subsystems] Discovering subsystems at path D:/Unity/Editors/6000.0.82f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/unity sources/Mini Hero_Fuck you/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3060 (ID=0x2504)
+    Vendor:   NVIDIA
+    VRAM:     12113 MB
+    Driver:   32.0.16.2124
+Initialize mono
+Mono path[0] = 'D:/Unity/Editors/6000.0.82f1/Editor/Data/Managed'
+Mono path[1] = 'D:/Unity/Editors/6000.0.82f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Unity/Editors/6000.0.82f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56172
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Unity/Editors/6000.0.82f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968244227595-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: D:/Unity/Editors/6000.0.82f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.019474 seconds.
+- Loaded All Assemblies, in  1.547 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 658 ms
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.143 seconds
+Domain Reload Profiling: 2677ms
+	BeginReloadAssembly (334ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (175ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (91ms)
+	LoadAllAssembliesAndSetupDomain (922ms)
+		LoadAssemblies (323ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (914ms)
+			TypeCache.Refresh (912ms)
+				TypeCache.ScanAssembly (640ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (1144ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1095ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (775ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (79ms)
+			ProcessInitializeOnLoadAttributes (170ms)
+			ProcessInitializeOnLoadMethodAttributes (66ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  4.051 seconds
+Refreshing native plugins compatible for Editor in 8.12 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 8.56 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.958 seconds
+Domain Reload Profiling: 4993ms
+	BeginReloadAssembly (408ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (9ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (39ms)
+	RebuildCommonClasses (48ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (65ms)
+	LoadAllAssembliesAndSetupDomain (3496ms)
+		LoadAssemblies (3439ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (356ms)
+			TypeCache.Refresh (302ms)
+				TypeCache.ScanAssembly (279ms)
+			BuildScriptInfoCaches (44ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (959ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (818ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (20ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (223ms)
+			ProcessInitializeOnLoadAttributes (343ms)
+			ProcessInitializeOnLoadMethodAttributes (206ms)
+			AfterProcessingInitializeOnLoad (20ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+Refreshing native plugins compatible for Editor in 9.86 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 3: URL rejected: Malformed input to a URL function
+Unloading 3559 unused Assets / (1.3 MB). Loaded Objects now: 4044.
+Memory consumption went from 92.0 MB to 90.7 MB.
+Total: 13.153600 ms (FindLiveObjects: 0.655400 ms CreateObjectMapping: 0.624900 ms MarkObjects: 9.857900 ms  DeleteObjects: 2.012900 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 62924.617345 seconds.
+  path: Assets/Resources/soundevent/AWPBoltPush02.prefab
+  artifactKey: Guid(3bb661c3f257ca746845aa0b8606082a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/AWPBoltPush02.prefab using Guid(3bb661c3f257ca746845aa0b8606082a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '055c32ae4de3e076e8ffea46925ab327') in 0.0496611 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/AudioClip/AWP_Bolt_Push01.wav
+  artifactKey: Guid(90d7d5999beb6454b8027877aa520852) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/AWP_Bolt_Push01.wav using Guid(90d7d5999beb6454b8027877aa520852) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a182277a08d52bdf03a24cfe44a9dd21') in 0.0898178 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/AudioClip/BGM_battle1.wav
+  artifactKey: Guid(f60eca2c45f17554180de7b5216030bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/BGM_battle1.wav using Guid(f60eca2c45f17554180de7b5216030bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1de36d45191d2580c81c55514f60bffc') in 0.0152755 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Texture2D/UnitySplash3.png
+  artifactKey: Guid(73c6d5211a76b4144bad3b698871c9c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/UnitySplash3.png using Guid(73c6d5211a76b4144bad3b698871c9c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'efd5df9718c5f209d201ff0b06dd4fd4') in 0.033539 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Resources/soundevent/AWPBoltPull02.prefab
+  artifactKey: Guid(9ad22ad21fd36cc4182fe01b2b15f4cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/AWPBoltPull02.prefab using Guid(9ad22ad21fd36cc4182fe01b2b15f4cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd0ae04582d2467eb78bf36e0220effea') in 0.0064317 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Resources/soundevent/AWPBoltPush01.prefab
+  artifactKey: Guid(690e961db0e388a4683da889b9dd5a5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/AWPBoltPush01.prefab using Guid(690e961db0e388a4683da889b9dd5a5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '32b6265aeb7e4ed7859035c467d5a6f3') in 0.0034092 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/AudioClip/AWP_Bolt_Push02.wav
+  artifactKey: Guid(71b24fb2a0af24d499d4065697de0073) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/AWP_Bolt_Push02.wav using Guid(71b24fb2a0af24d499d4065697de0073) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8355d7ba5e2c615f4f56772869422fa7') in 0.0153968 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/effect/ah_pfb.prefab
+  artifactKey: Guid(13aa382995dd5f84a80e7d849a61df14) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/effect/ah_pfb.prefab using Guid(13aa382995dd5f84a80e7d849a61df14) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6571ec6983e4827b2a4835003286a058') in 0.04057 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 23
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Texture2D/BlackUI_hd.png
+  artifactKey: Guid(ad2449f12a27fb443a738dbac9c4ad8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/BlackUI_hd.png using Guid(ad2449f12a27fb443a738dbac9c4ad8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a1df6178ed38202da9ab6504e447f72a') in 0.0152023 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resources/soundevent/AWPBoltPull01.prefab
+  artifactKey: Guid(7d3ddf1b08a30b84f8c9ab6291b6c5dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/AWPBoltPull01.prefab using Guid(7d3ddf1b08a30b84f8c9ab6291b6c5dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1ff253dda3672be6fb8d9616af099a49') in 0.0029992 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Texture2D/UnitySplash.png
+  artifactKey: Guid(643359fb71ea87f4692a74109c284792) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/UnitySplash.png using Guid(643359fb71ea87f4692a74109c284792) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7b94fa521a7954bb1a3121b4e395ec7c') in 0.019244 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/Texture2D/BlackUI.png
+  artifactKey: Guid(219a4796498488d479c662cc9fe1ce91) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/BlackUI.png using Guid(219a4796498488d479c662cc9fe1ce91) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0305e35ba6c244d189be76882f8483c5') in 0.0098906 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Texture2D/blue brust_2_01.png
+  artifactKey: Guid(ea26ce3872fb7c14d9f044e16b0cd212) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/blue brust_2_01.png using Guid(ea26ce3872fb7c14d9f044e16b0cd212) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cafa3724911dd2d7cc163da923b5e989') in 0.0193596 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Mesh/ash_bin_02.asset
+  artifactKey: Guid(ef598b2bd4c82af4fb2d34c47b9e7019) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Mesh/ash_bin_02.asset using Guid(ef598b2bd4c82af4fb2d34c47b9e7019) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '45c97757d7fd30c58cdc4e711ee4e86a') in 0.376606 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 22.765836 seconds.
+  path: Assets/Texture2D
+  artifactKey: Guid(381a05f17155b244da52eace57e7c54c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D using Guid(381a05f17155b244da52eace57e7c54c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '192f5d4f2181014e18cebeef0a49aa65') in 0.0007563 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.045054 seconds.
+  path: Assets/Texture2D/037_8.png
+  artifactKey: Guid(eda33fd0f7d60224b85e6139ecf64d6d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/037_8.png using Guid(eda33fd0f7d60224b85e6139ecf64d6d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '99b8d41d978562bc2d1be238691df290') in 0.0157864 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Texture2D/button.png
+  artifactKey: Guid(bb0317d5ba103c14a897207667f16444) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/button.png using Guid(bb0317d5ba103c14a897207667f16444) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '17cadeac82d17a17fec867761f69e48c') in 0.0140726 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Texture2D/button on hover.png
+  artifactKey: Guid(7eaa35ea8321b1441b2313606d869e44) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/button on hover.png using Guid(7eaa35ea8321b1441b2313606d869e44) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '44fe17f9a54c0f91a1a0c7d2efecbf34') in 0.0137628 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Texture2D/Cannon_02.png
+  artifactKey: Guid(a29c1dd6981e98842be5fc69b86271bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Cannon_02.png using Guid(a29c1dd6981e98842be5fc69b86271bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '76edbe89666babbcb30d111655ce6e97') in 0.0124566 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Texture2D/box.png
+  artifactKey: Guid(5101ee01117b8ef4d9a50c6edb8a63aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/box.png using Guid(5101ee01117b8ef4d9a50c6edb8a63aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2564d96efee1b77c14486201fe6f2205') in 0.0135894 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Texture2D/chaiqianduizhang.png
+  artifactKey: Guid(6379f65754872a94598adc4ccf4aef57) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/chaiqianduizhang.png using Guid(6379f65754872a94598adc4ccf4aef57) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ecabd76b1eda54f8b36fb8aec66b7613') in 0.0166941 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000129 seconds.
+  path: Assets/Texture2D/037_20.png
+  artifactKey: Guid(44b5cb2aa10ab6c4f95c52bf60775c30) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/037_20.png using Guid(44b5cb2aa10ab6c4f95c52bf60775c30) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dfc806d4376a5b8b76edc7fd48a63926') in 0.0157283 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Texture2D/blue brust_2_05.png
+  artifactKey: Guid(95a1174c68d492a4daf081e216014db3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/blue brust_2_05.png using Guid(95a1174c68d492a4daf081e216014db3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e73d977c81b40f022a94f96ec7e9ea6f') in 0.010075 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Texture2D/button on.png
+  artifactKey: Guid(c316f6040619ebf4ca071c3f98cbcd09) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/button on.png using Guid(c316f6040619ebf4ca071c3f98cbcd09) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e095711c3e1eca3fddc1b9cd824872d8') in 0.0160803 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000162 seconds.
+  path: Assets/Texture2D/037_32.png
+  artifactKey: Guid(c033a4fc0ffaedf40aa7c26711c7228b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/037_32.png using Guid(c033a4fc0ffaedf40aa7c26711c7228b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bb8abfc27cd32631c5f83afc2f9fb20a') in 0.0117827 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.768467 seconds.
+  path: Assets/Texture2D/combustion_02.png
+  artifactKey: Guid(11c7484c3fae5f4438486c7f40f01f57) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/combustion_02.png using Guid(11c7484c3fae5f4438486c7f40f01f57) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b334021b3121d2406542d8088e004d22') in 0.0144897 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Texture2D/daoju_cap.png
+  artifactKey: Guid(1f68ce285682ce24d8a4bb2d5793bcd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/daoju_cap.png using Guid(1f68ce285682ce24d8a4bb2d5793bcd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b9012302cc94d9bc875e74a9f3565e85') in 0.0153175 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Texture2D/crystal.png
+  artifactKey: Guid(bc967278227038c479c1ed93188aca1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/crystal.png using Guid(bc967278227038c479c1ed93188aca1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'af72119978b040baade6f31bdb7cc5ed') in 0.0172547 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.819026 seconds.
+  path: Assets/Texture2D/EscToExit_Text.png
+  artifactKey: Guid(cb9c06b7becf5e442a6f4ae54334f207) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/EscToExit_Text.png using Guid(cb9c06b7becf5e442a6f4ae54334f207) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8eb64ce86c712e2e4bee3033afbc8c77') in 0.0197846 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Texture2D/game_ui_part3.png
+  artifactKey: Guid(b74b647bed40bf24ebecd09c05a0158b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/game_ui_part3.png using Guid(b74b647bed40bf24ebecd09c05a0158b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '464dcf91434743d9e698b7be03d974ab') in 0.0162803 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Texture2D/game_ui_part1.png
+  artifactKey: Guid(ac07f90d23269f54b869d3798c0cfda4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/game_ui_part1.png using Guid(ac07f90d23269f54b869d3798c0cfda4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a39b7bf9a488810f8a000c5c3dbed541') in 0.014103 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Texture2D/game_ui_part3_hd.png
+  artifactKey: Guid(2bee6d91464271046a10215d56d3cf05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/game_ui_part3_hd.png using Guid(2bee6d91464271046a10215d56d3cf05) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '65ee668412dfd6739527ad47555e9d32') in 0.0219831 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.079453 seconds.
+  path: Assets/Texture2D/game_ui_part4_hd.png
+  artifactKey: Guid(fbc0ea287c4e78746909c7fad0d23ce4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/game_ui_part4_hd.png using Guid(fbc0ea287c4e78746909c7fad0d23ce4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e0dfed7aa0c3ed4421f894536a0444ac') in 0.016873 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Texture2D/hit_01.png
+  artifactKey: Guid(40325a894c9251747af9af7c87c89e6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/hit_01.png using Guid(40325a894c9251747af9af7c87c89e6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '869e548b29e3da3ad5d2bef74c879765') in 0.012977 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Texture2D/horizontal scrollbar thumb.png
+  artifactKey: Guid(e8370de5e010c7a41823ca2288be4fd9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/horizontal scrollbar thumb.png using Guid(e8370de5e010c7a41823ca2288be4fd9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f0dc93de23e0dfea4f9798d4b71c494f') in 0.0148949 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Texture2D/horizontalslider.png
+  artifactKey: Guid(40551e5b4a90c544fabbc6e9ba45e21b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/horizontalslider.png using Guid(40551e5b4a90c544fabbc6e9ba45e21b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '186a8383c1f75a45dd9bb35942a2866c') in 0.0145284 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.461830 seconds.
+  path: Assets/Texture2D/landmine_01.png
+  artifactKey: Guid(55ba55887689ccf4f94190ff4de2621f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/landmine_01.png using Guid(55ba55887689ccf4f94190ff4de2621f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0e61f1b00895244db96b494b08a9cce0') in 0.0136379 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Texture2D/MainCharacter.png
+  artifactKey: Guid(7afa999d1261fba418249a1ea2d878cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/MainCharacter.png using Guid(7afa999d1261fba418249a1ea2d878cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '24a9aa4ece3132847112432b515f1e7d') in 0.0164584 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000136 seconds.
+  path: Assets/Texture2D/M200&Mcmillan_TAC_50.png
+  artifactKey: Guid(53d35750f2da56d4384a4d18226c8154) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/M200&Mcmillan_TAC_50.png using Guid(53d35750f2da56d4384a4d18226c8154) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e994a6555c16894ac1bfd434d0c9fe0b') in 0.0152119 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.839628 seconds.
+  path: Assets/Texture2D/pause_pop_texture_hd.png
+  artifactKey: Guid(7864ae255941e6d4cbc97821bda782a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/pause_pop_texture_hd.png using Guid(7864ae255941e6d4cbc97821bda782a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '89f88228bfc46c3ce7212ac653b403b5') in 0.0194608 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Texture2D/slider thumb.png
+  artifactKey: Guid(91215ff7a99cffd48bf2dc6b143c0646) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/slider thumb.png using Guid(91215ff7a99cffd48bf2dc6b143c0646) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '082d06eb3fd4deda78314cc5d6f73b09') in 0.0146629 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Texture2D/slash.png
+  artifactKey: Guid(a2ad3cf0bab512d41a5cee4ae2fcefc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/slash.png using Guid(a2ad3cf0bab512d41a5cee4ae2fcefc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c4669cb9a023d3322c6693db46e4dbe6') in 0.0207299 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Texture2D/smoke.png
+  artifactKey: Guid(5ab7eac3d4e90934ab2e9fdee8cf5d78) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/smoke.png using Guid(5ab7eac3d4e90934ab2e9fdee8cf5d78) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a288b2eaefd9deb036cff8469110a433') in 0.0163377 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.785080 seconds.
+  path: Assets/Texture2D/smoke_01.png
+  artifactKey: Guid(a0b7648a98c5d0a4ab128ba4067e9a67) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/smoke_01.png using Guid(a0b7648a98c5d0a4ab128ba4067e9a67) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '96776d5271da701b61e7ea398c36baa1') in 0.0128953 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Texture2D/svd fire_01.png
+  artifactKey: Guid(ef4db3338182755479fff3704765b369) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/svd fire_01.png using Guid(ef4db3338182755479fff3704765b369) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b2c90fb382db5d31f4ec2eaaf37a51a4') in 0.0145078 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Texture2D/svd attack_02.png
+  artifactKey: Guid(76d28568c317fd04ca1da297efb6ddb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/svd attack_02.png using Guid(76d28568c317fd04ca1da297efb6ddb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a5a0b5770da4bd96323e966fcdeb9ae2') in 0.0143467 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Texture2D/svd attack_01.png
+  artifactKey: Guid(d24bf1a73197b6145bfdb40dd981a448) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/svd attack_01.png using Guid(d24bf1a73197b6145bfdb40dd981a448) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ca4c7fc1d35397ff954aa96f51604666') in 0.0199057 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000667 seconds.
+  path: Assets/Texture2D/textfield hover.png
+  artifactKey: Guid(fc691625d4cde2142bb8c5a4eb7642ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/textfield hover.png using Guid(fc691625d4cde2142bb8c5a4eb7642ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a9b88a87c484566db1275c240833edec') in 0.0119182 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Texture2D/tixing_hd.png
+  artifactKey: Guid(1f7025d0c65e58d4c925aadb6b8a909b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/tixing_hd.png using Guid(1f7025d0c65e58d4c925aadb6b8a909b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9be11ffee30823a3194d7b6690b06286') in 0.0151658 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Texture2D/toggle on active.png
+  artifactKey: Guid(553f156cc805cb6458503496f7df8dfe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/toggle on active.png using Guid(553f156cc805cb6458503496f7df8dfe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd99218284a9d094acbc3538fee6810ef') in 0.013969 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Texture2D/toggle hover.png
+  artifactKey: Guid(00bad3399a2960649ba26c1ec1083f4d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/toggle hover.png using Guid(00bad3399a2960649ba26c1ec1083f4d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '13b0b32582aa980db0ad4029428e5fe2') in 0.0136621 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.061606 seconds.
+  path: Assets/Texture2D/Tomahawk_02.png
+  artifactKey: Guid(ed4eb08bf5bfbd3408ecf0838576ed6a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Tomahawk_02.png using Guid(ed4eb08bf5bfbd3408ecf0838576ed6a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '215acbcdf907bce4ac1469b623ff372c') in 0.0068101 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Texture2D/Tomahawk_5_02.png
+  artifactKey: Guid(a2214c57d8589c04b86c84f6e7363cd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Tomahawk_5_02.png using Guid(a2214c57d8589c04b86c84f6e7363cd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '02cc43af1d6907c5a55c741b6155f52f') in 0.0081254 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Texture2D/truck explosion_02.png
+  artifactKey: Guid(437aed8d879c3b54788e22a87e68b366) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/truck explosion_02.png using Guid(437aed8d879c3b54788e22a87e68b366) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd98e692717125d338a6720373bac077d') in 0.0163389 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Texture2D/Tomahawk_5_04.png
+  artifactKey: Guid(500cee884406cb348a6119884fb6d770) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Tomahawk_5_04.png using Guid(500cee884406cb348a6119884fb6d770) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2e44113a67de40af1c9aea91f5953604') in 0.0158263 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.427160 seconds.
+  path: Assets/Texture2D/truck explosion_03.png
+  artifactKey: Guid(2ecfb4a5191f5d54891dee816fae6a61) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/truck explosion_03.png using Guid(2ecfb4a5191f5d54891dee816fae6a61) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cc2293541d2977e64c3cf6a3c543b1c5') in 0.0198582 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Texture2D/truck explosion_06.png
+  artifactKey: Guid(867e4e57902b6f746a30d787177e8853) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/truck explosion_06.png using Guid(867e4e57902b6f746a30d787177e8853) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1722b5328872cdd4336feee0a0da350f') in 0.007307 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Texture2D/UI-icon_72.png
+  artifactKey: Guid(e8e62f1d1ac9e0045853af870b56d340) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/UI-icon_72.png using Guid(e8e62f1d1ac9e0045853af870b56d340) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2ff76399990c630392e574148f3e2362') in 0.0170928 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.112599 seconds.
+  path: Assets/Texture2D/UnityWatermark-beta.png
+  artifactKey: Guid(4f9a487fee8850b4e825fa82fc4c5b8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/UnityWatermark-beta.png using Guid(4f9a487fee8850b4e825fa82fc4c5b8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '50306ea2478baee35da43759e82bbe63') in 0.0213853 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Texture2D/UnityWatermark-proto.png
+  artifactKey: Guid(10001fe1196c30f4e99a24973dfdc05f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/UnityWatermark-proto.png using Guid(10001fe1196c30f4e99a24973dfdc05f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '37a9863694f8b355942a9f538ec37a86') in 0.0155044 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Texture2D/UnityWatermark-trial.png
+  artifactKey: Guid(713d0b7491e5c12489ffad430206c983) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/UnityWatermark-trial.png using Guid(713d0b7491e5c12489ffad430206c983) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '46b6fbd519c7358c1a3ba13a34fe9dfe') in 0.0141383 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.469895 seconds.
+  path: Assets/Texture2D/WarningSign.png
+  artifactKey: Guid(7b6a967156053e14cbbe4866148c5f74) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/WarningSign.png using Guid(7b6a967156053e14cbbe4866148c5f74) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e6c0ec130db3f280cc919ae737cd9d40') in 0.0143992 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Texture2D/WhiteUI_hd.png
+  artifactKey: Guid(822d52d7c9b0add43a375b0e0bd1729f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/WhiteUI_hd.png using Guid(822d52d7c9b0add43a375b0e0bd1729f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c959f7ee59bd6492c04ada11743701e2') in 0.0158216 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Texture2D/weapon_M200.png
+  artifactKey: Guid(5c216381c5c247f4c90b606ae32915dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/weapon_M200.png using Guid(5c216381c5c247f4c90b606ae32915dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '03f870b1500c652a6e60b2a94bf7538c') in 0.0172872 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Texture2D/weapon_M200_hd.png
+  artifactKey: Guid(d45cc24cb3e9f3743a5bcc8f5510dd4c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/weapon_M200_hd.png using Guid(d45cc24cb3e9f3743a5bcc8f5510dd4c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a06d080a771263a1189aae18799d4461') in 0.0155042 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.013446 seconds.
+  path: Assets/Texture2D/Zbs-3d_01.png
+  artifactKey: Guid(86ccacc46448bb84b85ab4d33459dffa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Zbs-3d_01.png using Guid(86ccacc46448bb84b85ab4d33459dffa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '57b591db3bd64522fc6678d970c6b6d6') in 0.0148022 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Texture2D/Zbs-3d_04.png
+  artifactKey: Guid(b8bd99ccab3d04b458169ffa0a36dd92) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Zbs-3d_04.png using Guid(b8bd99ccab3d04b458169ffa0a36dd92) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '88e454d675db259d09c8174bd31317f9') in 0.0168866 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Texture2D/Zbs-3d_10.png
+  artifactKey: Guid(03d8ee4f8346f12458a120e07d05c910) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Zbs-3d_10.png using Guid(03d8ee4f8346f12458a120e07d05c910) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6d8e4a311a9acd19be7a1fc3031f7053') in 0.0180372 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Texture2D/Zbs-3d_08.png
+  artifactKey: Guid(72ac42029be4737409c0370209dd27f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Zbs-3d_08.png using Guid(72ac42029be4737409c0370209dd27f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'de1b7089e90aae37bb1ad1f5a4254480') in 0.0145432 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.369409 seconds.
+  path: Assets/Texture2D/Zbs-3d_12.png
+  artifactKey: Guid(1fdae8c0cf0974542906dd1bb1d00e5e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Zbs-3d_12.png using Guid(1fdae8c0cf0974542906dd1bb1d00e5e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2f609bcbc191d3ac8bded33f27db6e33') in 0.0144931 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000273 seconds.
+  path: Assets/Texture2D/Zbs-3d_15.png
+  artifactKey: Guid(b2f397f3016124d44b5a464735ae8f5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Zbs-3d_15.png using Guid(b2f397f3016124d44b5a464735ae8f5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '49df3d62c2394adbc1250e6745c7faab') in 0.0148853 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Texture2D/Zbs-3d_h_04.png
+  artifactKey: Guid(72c0ba68ed739ce4396d66f6ff8e57cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Zbs-3d_h_04.png using Guid(72c0ba68ed739ce4396d66f6ff8e57cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '58e6cef921cf9f693012b1eca4872257') in 0.0159495 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Texture2D/Zbs-3d_h_01.png
+  artifactKey: Guid(83a755ca796fc024a9fc73ad68f7dfa6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Zbs-3d_h_01.png using Guid(83a755ca796fc024a9fc73ad68f7dfa6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ed0aea5f100a02ca71d94160ee86496b') in 0.0130681 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.328203 seconds.
+  path: Assets/Texture2D/Zbs-3d_h_05.png
+  artifactKey: Guid(3e5240090b6204e4aacf3a54e46d0ae5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Zbs-3d_h_05.png using Guid(3e5240090b6204e4aacf3a54e46d0ae5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b95c1de8c2c2a4b37076c7953e42f898') in 0.0126636 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Texture2D/Zbs-LM_01.png
+  artifactKey: Guid(1c987c9e2f2b2814cabc741ec7b3890f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Zbs-LM_01.png using Guid(1c987c9e2f2b2814cabc741ec7b3890f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '26467433f09534df397233712b30a414') in 0.0170945 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Texture2D/Zbs-sky_01.png
+  artifactKey: Guid(addd256ddfbf9114b879ec48599174fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Zbs-sky_01.png using Guid(addd256ddfbf9114b879ec48599174fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '22a1d7e6f393e4e4d5afb4aa0b6e238d') in 0.0137419 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 301.688077 seconds.
+  path: Assets/Material/com_china-Zbs-3d_11.mat
+  artifactKey: Guid(4a35c52fbaa90634c903a0421951023c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_11.mat using Guid(4a35c52fbaa90634c903a0421951023c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '30ee669869ebbdec765ce79ea7ef5e21') in 0.0516211 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Material/com_china-zbs-3d_h_06.mat
+  artifactKey: Guid(65f183f881e2689468d8f521ba182cb4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-zbs-3d_h_06.mat using Guid(65f183f881e2689468d8f521ba182cb4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '59622d99a7a08f4903073ef14df8b6e2') in 0.0165853 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Material/com_china-Zbs-3d_h_05.mat
+  artifactKey: Guid(a3049b4f6f6cd9d4c9374f995c97b54a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_h_05.mat using Guid(a3049b4f6f6cd9d4c9374f995c97b54a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8562f4bc001d56df14471474ef94b603') in 0.017857 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Material/com_china-Zbs-3d_15.mat
+  artifactKey: Guid(19275a827e5cd294bb9619e50012a6cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_15.mat using Guid(19275a827e5cd294bb9619e50012a6cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1357752ea6e470e774921a47b26575fa') in 0.0179649 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/effect/combustion.prefab
+  artifactKey: Guid(0dcd2de49b2df464a9588c455e437820) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/effect/combustion.prefab using Guid(0dcd2de49b2df464a9588c455e437820) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '367379fa7e73f47cd58d2fe0dec0f381') in 0.0036377 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Material/com_china-Zbs-3d_h_04.mat
+  artifactKey: Guid(acaa5326daa184049a5a734fca0b6277) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_h_04.mat using Guid(acaa5326daa184049a5a734fca0b6277) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '425e40a934cf7dca287e74cbc0cf56eb') in 0.0170927 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Material/com_china-Zbs-DM_02.mat
+  artifactKey: Guid(d03735a1b2ad16148a30e12a2804763f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-DM_02.mat using Guid(d03735a1b2ad16148a30e12a2804763f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c40a9e3cf43f9ba9069b85068c26b4b8') in 0.0186849 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resources/soundevent/FxBodyHit02.prefab
+  artifactKey: Guid(2d9d82c6642e1b04b91fec997b55d736) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/FxBodyHit02.prefab using Guid(2d9d82c6642e1b04b91fec997b55d736) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a133e98e2813d590b4e04566ed4ab6ae') in 0.0061848 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Material/combustion_02.mat
+  artifactKey: Guid(ace2dfd8c434c5b4387f7dca62375fc4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/combustion_02.mat using Guid(ace2dfd8c434c5b4387f7dca62375fc4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b3e35bd51b7778956903568edfce8b70') in 0.0197385 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Material/com_china-Zbs-3d_17.mat
+  artifactKey: Guid(85fe552236d4e0f4a82bd5b0494c6afc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_17.mat using Guid(85fe552236d4e0f4a82bd5b0494c6afc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7de3100befbe4d921cd3b8456dfa7f82') in 0.0201273 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Material/com_china-Zbs-3d_h_03.mat
+  artifactKey: Guid(db91fa8ec026d074aa283b73ff3fd3ad) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_h_03.mat using Guid(db91fa8ec026d074aa283b73ff3fd3ad) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5c43b35219069f50f4ea129ea4063c5c') in 0.0173239 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Material/com_china-Zbs-3d_14.mat
+  artifactKey: Guid(a95ef0a81af5e844eb73c355072b1891) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_14.mat using Guid(a95ef0a81af5e844eb73c355072b1891) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fffd338645da1a2c30e1369f49160937') in 0.0169714 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resources/soundevent/FxZombieGroup.prefab
+  artifactKey: Guid(5447a62d0ea5e4e4ab51527e2cc3b37d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/FxZombieGroup.prefab using Guid(5447a62d0ea5e4e4ab51527e2cc3b37d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4b00dc6d417a7558064227807d0c6657') in 0.0032268 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.058310 seconds.
+  path: Assets/Material/blue brust_2_04.mat
+  artifactKey: Guid(239694858d77ef14cb401350d2f1d67a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/blue brust_2_04.mat using Guid(239694858d77ef14cb401350d2f1d67a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4ee8d1e47de9ae4a16b353b8da3b1da1') in 0.0138666 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/effect/burst_blue_02.prefab
+  artifactKey: Guid(1f9f32632e12609498f2fe0df9f1848b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/effect/burst_blue_02.prefab using Guid(1f9f32632e12609498f2fe0df9f1848b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2f7123d9d0ec28f7d3dbe0a7487b3faf') in 0.0027652 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 26
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Material/blue brust_2_06.mat
+  artifactKey: Guid(c7fb6439f84c538469213bdf2df455a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/blue brust_2_06.mat using Guid(c7fb6439f84c538469213bdf2df455a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8340c3b6fa22acc696ccb009d0a1288e') in 0.0136226 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/effect/burst_blue_01.prefab
+  artifactKey: Guid(4376325f22438384a9b2075a2bddecf0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/effect/burst_blue_01.prefab using Guid(4376325f22438384a9b2075a2bddecf0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '305f25494ef0c209e1ca8a87de1f4200') in 0.003004 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.430576 seconds.
+  path: Assets/Material/blue brust_2_01.mat
+  artifactKey: Guid(8289579b15bd3a44da6723d21a8eff3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/blue brust_2_01.mat using Guid(8289579b15bd3a44da6723d21a8eff3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd6e198d8d3043a76f6da50befe47adb1') in 0.0140303 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 38.816458 seconds.
+  path: Assets/Resources/zombiesniper/tuifonts/037-13@2x.png
+  artifactKey: Guid(fd9d5e6402989a44187ab6b7de6fb58b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/tuifonts/037-13@2x.png using Guid(fd9d5e6402989a44187ab6b7de6fb58b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '15b0dfbe3719dd7c15db0135c0dd1ba8') in 0.0114799 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.019199 seconds.
+  path: Assets/Resources/zombiesniper/tuifonts/037-16@2x.png
+  artifactKey: Guid(790248f41e20f104d90332c5a10b5056) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/tuifonts/037-16@2x.png using Guid(790248f41e20f104d90332c5a10b5056) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5f80c69521860097ce1aa7e2c79a32c9') in 0.013122 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/AudioClip/Explo_Large01.wav
+  artifactKey: Guid(a4abf4479e6b73d40af15feb7da36021) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Explo_Large01.wav using Guid(a4abf4479e6b73d40af15feb7da36021) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '42122a692527f97c568da8e1cf719a00') in 0.0160299 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000148 seconds.
+  path: Assets/Resources/soundevent/FxTowerFall02.prefab
+  artifactKey: Guid(e06151302db9cae4c9c133fdd2ec5ac6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/FxTowerFall02.prefab using Guid(e06151302db9cae4c9c133fdd2ec5ac6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8070c69781c913f7fb8af74fed24bfb4') in 0.0029086 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resources/soundevent/FxExploEnergyLarge01.prefab
+  artifactKey: Guid(7d34d84bf7cb2d644ab9de6504be678d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/FxExploEnergyLarge01.prefab using Guid(7d34d84bf7cb2d644ab9de6504be678d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9052f89765a6307a3deb599cdd53e432') in 0.003912 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resources/soundevent/FxFireLoop01.prefab
+  artifactKey: Guid(9d53d6d39ade397449b985d47c5e8dc9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/FxFireLoop01.prefab using Guid(9d53d6d39ade397449b985d47c5e8dc9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '92f2a5d115e0763a4f4d420f6b15ecd7') in 0.0026277 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Resources/soundevent/FxExploLarge01.prefab
+  artifactKey: Guid(5b9681f73a919aa4684fd4ce756ff139) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/FxExploLarge01.prefab using Guid(5b9681f73a919aa4684fd4ce756ff139) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dde4869bf1427ca27fc6fa747db61836') in 0.0034738 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resources/soundevent/FxMetalHit01.prefab
+  artifactKey: Guid(0e0450c46de5e0540945e98ad42d9d54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/FxMetalHit01.prefab using Guid(0e0450c46de5e0540945e98ad42d9d54) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5b8af1673f5be5c24f6507b7d5c8741c') in 0.004447 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/AudioClip/Explo_Large02.wav
+  artifactKey: Guid(5d35a83d00bfb0544a071a9245c7a66e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Explo_Large02.wav using Guid(5d35a83d00bfb0544a071a9245c7a66e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e5b480c55e7574771d9713f0c6440704') in 0.0124215 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Resources/soundevent/FxExploMed01.prefab
+  artifactKey: Guid(afcc6160bb908574f8ef98e8838d3349) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/FxExploMed01.prefab using Guid(afcc6160bb908574f8ef98e8838d3349) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '32eb8fac7faf2b014eb249dafd0afd6c') in 0.0031637 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resources/soundevent/FxTowerFall01.prefab
+  artifactKey: Guid(7b283533ffbba6e4387a8a0b2a78b75c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/FxTowerFall01.prefab using Guid(7b283533ffbba6e4387a8a0b2a78b75c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6ec71fdfe1c783c9c999575d6eec9735') in 0.0026762 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.457333 seconds.
+  path: Assets/AudioClip/Alarm_Loop03.wav
+  artifactKey: Guid(031255083b3b32240b282007095eb63f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Alarm_Loop03.wav using Guid(031255083b3b32240b282007095eb63f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd75875c2a2e0147b5d60a1b8e7180913') in 0.0132858 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/AudioClip/AWP_Reload02.wav
+  artifactKey: Guid(dd11dfc77e3844f409fb701bdf8e33e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/AWP_Reload02.wav using Guid(dd11dfc77e3844f409fb701bdf8e33e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '21058e3b17fcae09193b50d136b80161') in 0.0155156 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.001197 seconds.
+  path: Assets/AnimationClip
+  artifactKey: Guid(b977079f10847b7479df04f3f3be8db8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AnimationClip using Guid(b977079f10847b7479df04f3f3be8db8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9cc42995d2b9ef4762465a2e039b96e7') in 0.000934 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.489511 seconds.
+  path: Assets/AudioClip/Body_Hit01.wav
+  artifactKey: Guid(aef1ce7fdc9c10a49b50bf811b5dd6e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Body_Hit01.wav using Guid(aef1ce7fdc9c10a49b50bf811b5dd6e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c431fdf08324c400dbf381416f0a3bd2') in 0.0136948 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/AudioClip/Hit_MetalCover01.wav
+  artifactKey: Guid(cd44f5015f487064e82434d5ad715803) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Hit_MetalCover01.wav using Guid(cd44f5015f487064e82434d5ad715803) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '73934557180cc9f930a7a5525f9bf489') in 0.0152602 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/effect/hit.prefab
+  artifactKey: Guid(324c11e44c05d014c81384d593011524) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/effect/hit.prefab using Guid(324c11e44c05d014c81384d593011524) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7ddb4a02c4a88a6491290f1e1dfe19d6') in 0.0041391 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Material/hit_04.mat
+  artifactKey: Guid(31573e88932570c4b93390f8c94c4d6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/hit_04.mat using Guid(31573e88932570c4b93390f8c94c4d6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '66a12b11e99911aa52e9a0d24f370b00') in 0.0171897 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/AudioClip/Metal_Hit01.wav
+  artifactKey: Guid(ea522332f5933b041979b022ed042d6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Metal_Hit01.wav using Guid(ea522332f5933b041979b022ed042d6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '25efe7c2726777a88221ab87d9210c8d') in 0.013351 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/AudioClip/Body_Hit07.wav
+  artifactKey: Guid(2b1152d0d1c5fa64c8108698a3f16e43) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Body_Hit07.wav using Guid(2b1152d0d1c5fa64c8108698a3f16e43) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b22e1dde53caa64349c7ddacca763b31') in 0.0148407 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Resources/zombiesniper/ui/materials/WhiteUI_hd_M.mat
+  artifactKey: Guid(d48c0f7076de1b54dae6b269f400b5d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/ui/materials/WhiteUI_hd_M.mat using Guid(d48c0f7076de1b54dae6b269f400b5d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '713e67ad9d51a2d528e2bc41c95d4f8c') in 0.0137499 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/AudioClip/Metal_Hit02.wav
+  artifactKey: Guid(4f3fc2ed2b2e93e45b6de8282c027656) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Metal_Hit02.wav using Guid(4f3fc2ed2b2e93e45b6de8282c027656) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6602beeb8979fb15f87a723199277a82') in 0.0132419 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Resources/zombiesniper/ui/materials/WhiteUI_M.mat
+  artifactKey: Guid(3ea9f53a7c900a843a1b605c170a52b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/ui/materials/WhiteUI_M.mat using Guid(3ea9f53a7c900a843a1b605c170a52b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '390edb8024014b885f9404fac86065e5') in 0.0072775 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 113.419974 seconds.
+  path: Assets/Mesh/chaiqianduizhang.asset
+  artifactKey: Guid(f7eb7d99bb4fe044cbc67cf2896ceb81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Mesh/chaiqianduizhang.asset using Guid(f7eb7d99bb4fe044cbc67cf2896ceb81) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6ee0792a89baaec3fa1bb218b74e5ccd') in 0.0150851 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.010470 seconds.
+  path: Assets/Material/chaiqianduizhang-Material #31.mat
+  artifactKey: Guid(7ca5973f14349f346a4aac2630f993ad) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/chaiqianduizhang-Material #31.mat using Guid(7ca5973f14349f346a4aac2630f993ad) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '91ad651d512f8f32b0b67644729a60e3') in 0.014239 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.429820 seconds.
+  path: Assets/Resources/soundevent/AWPFire01.prefab
+  artifactKey: Guid(b7d1a79f2b460364ea214724fc219be2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/AWPFire01.prefab using Guid(b7d1a79f2b460364ea214724fc219be2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1c8975c4938407fc6270fb7217f96a83') in 0.0025112 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.003140 seconds.
+  path: Assets/Resources/soundevent/MonDeath01.prefab
+  artifactKey: Guid(550790a65e189b74d80758c45c1150b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/MonDeath01.prefab using Guid(550790a65e189b74d80758c45c1150b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b4a03ee527888fb881ae712f21acef71') in 0.0031327 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.010055 seconds.
+  path: Assets/Resources/soundevent/PreExplo01.prefab
+  artifactKey: Guid(89f6805ef498d3946babf1fc9023da94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/PreExplo01.prefab using Guid(89f6805ef498d3946babf1fc9023da94) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9e2230576799ec411d2755a4c62ff481') in 0.0028045 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000214 seconds.
+  path: Assets/Resources/soundevent/RifleBoltPull01.prefab
+  artifactKey: Guid(92cc5efb1a237f94fbd580e86f781c6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/RifleBoltPull01.prefab using Guid(92cc5efb1a237f94fbd580e86f781c6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'aadae711eef179a33f0b955d72fada07') in 0.0044481 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resources/soundevent/RifleDropout01.prefab
+  artifactKey: Guid(ba4c556f7ab40bc4ebe3e71084d23875) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/RifleDropout01.prefab using Guid(ba4c556f7ab40bc4ebe3e71084d23875) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e7a7bca08fad67d6afef94761d19ed07') in 0.0043693 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resources/soundevent/RifleBoltPush02.prefab
+  artifactKey: Guid(6a22d9d4ff4549248b6f399eb9bdc54a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/RifleBoltPush02.prefab using Guid(6a22d9d4ff4549248b6f399eb9bdc54a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c4609cfea965834038b56fa3b4d946e3') in 0.0031047 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Resources/soundevent/MonDeath03.prefab
+  artifactKey: Guid(8966f7b39cecd0445ab0b11e41e38173) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/MonDeath03.prefab using Guid(8966f7b39cecd0445ab0b11e41e38173) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fa9861d63b3adadf5923aef6c90676cf') in 0.0031779 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

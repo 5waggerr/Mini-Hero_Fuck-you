@@ -1,0 +1,347 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.0/staging' branch; Version is '6000.0.82f1 (2fb0dae735e1) revision 3125466'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 32651 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Tareq" at "2026-12-08T17:37:47.0009721Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-08T17:37:47Z
+
+COMMAND LINE ARGUMENTS:
+D:\Unity\Editors\6000.0.82f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker6
+-projectPath
+D:/unity sources/Mini Hero_Fuck you
+-logFile
+Logs/AssetImportWorker6.log
+-srvPort
+63044
+-parentPid
+27060
+-analyticsCloudUserId
+18968244227595
+-analyticsLocalProjectId
+a662f616d6b0c274bab081f80d4dc6ff
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+b5c581f11d0c93f5181b8f4867fdde8acd0375a7
+-cbmMachineId
+pMwBIT3UR2epI5sFUEQgi2O7qPk=
+-licensingIpc
+LicenseClient-Tareq
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: D:/unity sources/Mini Hero_Fuck you
+D:/unity sources/Mini Hero_Fuck you
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [26712]  Target information:
+
+Player connection [26712]  * "[IP] 192.168.2.3 [Port] 0 [Flags] 2 [Guid] 3109508562 [EditorId] 3109508562 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GMAJ7RS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [26712]  * "[IP] 26.129.34.114 [Port] 0 [Flags] 2 [Guid] 3109508562 [EditorId] 3109508562 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GMAJ7RS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [26712]  * "[IP] 192.168.116.1 [Port] 0 [Flags] 2 [Guid] 3109508562 [EditorId] 3109508562 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GMAJ7RS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [26712]  * "[IP] 192.168.153.1 [Port] 0 [Flags] 2 [Guid] 3109508562 [EditorId] 3109508562 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GMAJ7RS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [26712] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [26712] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 9900, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              faff31d073764aa0bad98e1443eceeba
+  Correlation Id:          2c4ae2eee69000ca2eb1653bfacea2da
+  External correlation Id: 5457521756118782030
+  Machine Id:              pMwBIT3UR2epI5sFUEQgi2O7qPk=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Tareq" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Tareq-notifications" at "2026-12-08T17:37:47.0618778Z"
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 11.72 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.82f1 (2fb0dae735e1)
+[Subsystems] Discovering subsystems at path D:/Unity/Editors/6000.0.82f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/unity sources/Mini Hero_Fuck you/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3060 (ID=0x2504)
+    Vendor:   NVIDIA
+    VRAM:     12113 MB
+    Driver:   32.0.16.2124
+Initialize mono
+Mono path[0] = 'D:/Unity/Editors/6000.0.82f1/Editor/Data/Managed'
+Mono path[1] = 'D:/Unity/Editors/6000.0.82f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Unity/Editors/6000.0.82f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56236
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Unity/Editors/6000.0.82f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968244227595-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: D:/Unity/Editors/6000.0.82f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.015646 seconds.
+- Loaded All Assemblies, in  0.610 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 302 ms
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.661 seconds
+Domain Reload Profiling: 1264ms
+	BeginReloadAssembly (274ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (45ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (73ms)
+	LoadAllAssembliesAndSetupDomain (198ms)
+		LoadAssemblies (269ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (191ms)
+			TypeCache.Refresh (189ms)
+				TypeCache.ScanAssembly (171ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (662ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (622ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (399ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (53ms)
+			ProcessInitializeOnLoadAttributes (115ms)
+			ProcessInitializeOnLoadMethodAttributes (52ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Curl error 3: URL rejected: Malformed input to a URL function
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  1.147 seconds
+Refreshing native plugins compatible for Editor in 7.11 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 7.28 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.694 seconds
+Domain Reload Profiling: 1828ms
+	BeginReloadAssembly (313ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (33ms)
+	RebuildCommonClasses (44ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (52ms)
+	LoadAllAssembliesAndSetupDomain (710ms)
+		LoadAssemblies (746ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (186ms)
+			TypeCache.Refresh (144ms)
+				TypeCache.ScanAssembly (124ms)
+			BuildScriptInfoCaches (34ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (695ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (582ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (118ms)
+			ProcessInitializeOnLoadAttributes (270ms)
+			ProcessInitializeOnLoadMethodAttributes (159ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 7.69 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 3: URL rejected: Malformed input to a URL function
+Unloading 3559 unused Assets / (1.0 MB). Loaded Objects now: 4044.
+Memory consumption went from 93.9 MB to 92.9 MB.
+Total: 9.288200 ms (FindLiveObjects: 0.371100 ms CreateObjectMapping: 0.370900 ms MarkObjects: 7.084500 ms  DeleteObjects: 1.460400 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 63810.472686 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/others/truck_01.prefab
+  artifactKey: Guid(cf6619402cbf99c4cb5ce9807efb5bd2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/others/truck_01.prefab using Guid(cf6619402cbf99c4cb5ce9807efb5bd2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '84d942d3044839f9e7206e5cbbac5de4') in 0.1153418 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 35
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.609781 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/weapon/HandM200.prefab
+  artifactKey: Guid(2a9488490636bbc458f3453955919d9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/weapon/HandM200.prefab using Guid(2a9488490636bbc458f3453955919d9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6b489d4fd06e1949dfc69bb8856284da') in 0.1250372 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 114
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.434747 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/effect/burst_01.prefab
+  artifactKey: Guid(21f7db7c4fc9b5d4494fa745d4b46723) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/effect/burst_01.prefab using Guid(21f7db7c4fc9b5d4494fa745d4b46723) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b3ec9099cf09216806867e36cc27a5d3') in 0.0026436 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/effect/cement.prefab
+  artifactKey: Guid(87ea00e43a9b75a4f8c036d269cc0832) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/effect/cement.prefab using Guid(87ea00e43a9b75a4f8c036d269cc0832) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '87d5b75b9461cc57c49366be5c0d62f8') in 0.0020615 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/effect/container smoke.prefab
+  artifactKey: Guid(4664cff5cdf073a4ab66511daeb6196c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/effect/container smoke.prefab using Guid(4664cff5cdf073a4ab66511daeb6196c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7680f9f43a0fb08e4458005097ceda75') in 0.0017266 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000565 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/effect/RocketFire.prefab
+  artifactKey: Guid(259c398234f81df44a782c2c12aace89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/effect/RocketFire.prefab using Guid(259c398234f81df44a782c2c12aace89) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a20ace13b55cb794560c7aea8543c651') in 0.0017737 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/effect/Shadow.prefab
+  artifactKey: Guid(7e84ffada0e005e4c94606f16ae4b07e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/effect/Shadow.prefab using Guid(7e84ffada0e005e4c94606f16ae4b07e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e4f7f5bfb2d48246c86466610066533c') in 0.00319 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/effect/svd fire.prefab
+  artifactKey: Guid(3d2a51ab2890d994eb4c7ec46c05b1ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/effect/svd fire.prefab using Guid(3d2a51ab2890d994eb4c7ec46c05b1ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6d49f5b8589a971284a4b2f8d9aa57a8') in 0.0020737 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000233 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/effect/svd attack.prefab
+  artifactKey: Guid(0a77cb53c53acb244903bef476c6669b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/effect/svd attack.prefab using Guid(0a77cb53c53acb244903bef476c6669b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8d2ba90ee029f2f714e4c40693b4163e') in 0.003445 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Resources/zombiesniper/perfabs/effect/truck explosion.prefab
+  artifactKey: Guid(b4415cc34446a15408187228fa744b2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/zombiesniper/perfabs/effect/truck explosion.prefab using Guid(b4415cc34446a15408187228fa744b2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f345cd228b9e9317dad99c812e67295e') in 0.0022749 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 23.789072 seconds.
+  path: Assets/Texture2D/0/Fireworks 1.png
+  artifactKey: Guid(6b5ea5a80b84ae14e9941265db3cc4e8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/0/Fireworks 1.png using Guid(6b5ea5a80b84ae14e9941265db3cc4e8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '32e4e2af8c15136376f5ed85ddd78174') in 0.0289021 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000105 seconds.
+  path: Assets/Texture2D/0/Zbs-3d_02.png
+  artifactKey: Guid(e98f2450f851d8345bd60473282f7f4d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/0/Zbs-3d_02.png using Guid(e98f2450f851d8345bd60473282f7f4d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '396ef59aa6456399d2cb2a04504557b3') in 0.0156397 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

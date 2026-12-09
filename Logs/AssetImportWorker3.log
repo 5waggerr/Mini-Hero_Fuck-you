@@ -1,0 +1,467 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.0/staging' branch; Version is '6000.0.82f1 (2fb0dae735e1) revision 3125466'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 32651 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Tareq" at "2026-12-08T17:28:51.4642623Z"
+Process architecture: x64
+Date: 2026-12-08T17:28:51Z
+
+COMMAND LINE ARGUMENTS:
+D:\Unity\Editors\6000.0.82f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker3
+-projectPath
+D:/unity sources/Mini Hero_Fuck you
+-logFile
+Logs/AssetImportWorker3.log
+-srvPort
+63044
+-parentPid
+27060
+-analyticsCloudUserId
+18968244227595
+-analyticsLocalProjectId
+a662f616d6b0c274bab081f80d4dc6ff
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+b5c581f11d0c93f5181b8f4867fdde8acd0375a7
+-cbmMachineId
+pMwBIT3UR2epI5sFUEQgi2O7qPk=
+-licensingIpc
+LicenseClient-Tareq
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: D:/unity sources/Mini Hero_Fuck you
+D:/unity sources/Mini Hero_Fuck you
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [22536]  Target information:
+
+Player connection [22536]  * "[IP] 192.168.2.3 [Port] 0 [Flags] 2 [Guid] 1348571348 [EditorId] 1348571348 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GMAJ7RS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [22536]  * "[IP] 26.129.34.114 [Port] 0 [Flags] 2 [Guid] 1348571348 [EditorId] 1348571348 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GMAJ7RS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [22536]  * "[IP] 192.168.116.1 [Port] 0 [Flags] 2 [Guid] 1348571348 [EditorId] 1348571348 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GMAJ7RS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [22536]  * "[IP] 192.168.153.1 [Port] 0 [Flags] 2 [Guid] 1348571348 [EditorId] 1348571348 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GMAJ7RS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [22536] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [22536] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 9900, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              6234c32f279e4ebf8805acf8cdaea352
+  Correlation Id:          2c4ae2eee69000ca2eb1653bfacea2da
+  External correlation Id: 8710431379605025898
+  Machine Id:              pMwBIT3UR2epI5sFUEQgi2O7qPk=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Tareq" (connect: 0.00s, validation: 0.00s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Tareq-notifications" at "2026-12-08T17:28:51.5391238Z"
+[Licensing::Module] Licensing Background thread has ended after 0.08s
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 18.92 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.82f1 (2fb0dae735e1)
+[Subsystems] Discovering subsystems at path D:/Unity/Editors/6000.0.82f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/unity sources/Mini Hero_Fuck you/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3060 (ID=0x2504)
+    Vendor:   NVIDIA
+    VRAM:     12113 MB
+    Driver:   32.0.16.2124
+Initialize mono
+Mono path[0] = 'D:/Unity/Editors/6000.0.82f1/Editor/Data/Managed'
+Mono path[1] = 'D:/Unity/Editors/6000.0.82f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Unity/Editors/6000.0.82f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56312
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Unity/Editors/6000.0.82f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968244227595-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: D:/Unity/Editors/6000.0.82f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.031677 seconds.
+- Loaded All Assemblies, in  0.601 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 287 ms
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.657 seconds
+Domain Reload Profiling: 1251ms
+	BeginReloadAssembly (261ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (44ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (93ms)
+	LoadAllAssembliesAndSetupDomain (184ms)
+		LoadAssemblies (256ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (177ms)
+			TypeCache.Refresh (175ms)
+				TypeCache.ScanAssembly (159ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (657ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (618ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (382ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (57ms)
+			ProcessInitializeOnLoadAttributes (121ms)
+			ProcessInitializeOnLoadMethodAttributes (53ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Curl error 3: URL rejected: Malformed input to a URL function
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  1.166 seconds
+Refreshing native plugins compatible for Editor in 7.84 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 8.54 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.701 seconds
+Domain Reload Profiling: 1854ms
+	BeginReloadAssembly (304ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (29ms)
+	RebuildCommonClasses (52ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (52ms)
+	LoadAllAssembliesAndSetupDomain (730ms)
+		LoadAssemblies (759ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (190ms)
+			TypeCache.Refresh (149ms)
+				TypeCache.ScanAssembly (128ms)
+			BuildScriptInfoCaches (34ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (701ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (586ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (125ms)
+			ProcessInitializeOnLoadAttributes (270ms)
+			ProcessInitializeOnLoadMethodAttributes (155ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 6.81 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 3: URL rejected: Malformed input to a URL function
+Unloading 3559 unused Assets / (1.1 MB). Loaded Objects now: 4044.
+Memory consumption went from 93.9 MB to 92.9 MB.
+Total: 8.677700 ms (FindLiveObjects: 0.326300 ms CreateObjectMapping: 0.299000 ms MarkObjects: 6.910300 ms  DeleteObjects: 1.140900 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 63309.972502 seconds.
+  path: Assets/AudioClip/Explo_EnergyLarge01.wav
+  artifactKey: Guid(e00c9ca9b4129cf4eb4f6d45166b6ece) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Explo_EnergyLarge01.wav using Guid(e00c9ca9b4129cf4eb4f6d45166b6ece) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3df62e4ce80e9b1710e5697d2fa4e914') in 0.1203269 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.406147 seconds.
+  path: Assets/AudioClip/AWP_Fire01.wav
+  artifactKey: Guid(fff5f153ca8aeb94c95ed9678ed9cb98) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/AWP_Fire01.wav using Guid(fff5f153ca8aeb94c95ed9678ed9cb98) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a196958bdde29bae6f2323290a5c9775') in 0.0126944 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/AudioClip/AWP_Reload01.wav
+  artifactKey: Guid(f5dfb42720f39de4c878b961253109a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/AWP_Reload01.wav using Guid(f5dfb42720f39de4c878b961253109a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e605acdd73a38049f0b5e0565c13b0fa') in 0.0157679 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 15.489621 seconds.
+  path: Assets/AudioClip/Body_Hit03.wav
+  artifactKey: Guid(3c93a49de10bda14eabb5c18622ab753) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Body_Hit03.wav using Guid(3c93a49de10bda14eabb5c18622ab753) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '899c4a8b3d1f6f9c17609f842ebd9cff') in 0.0124178 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/AudioClip/Body_Hit05.wav
+  artifactKey: Guid(990d5118ebc2a7348a172948e05aa97e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Body_Hit05.wav using Guid(990d5118ebc2a7348a172948e05aa97e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '326bd151457e772b913187ff7224a42d') in 0.0151437 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/AudioClip/Body_Hit08.wav
+  artifactKey: Guid(edb8384f114b89b4c9d42b6579a33e58) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Body_Hit08.wav using Guid(edb8384f114b89b4c9d42b6579a33e58) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cbcfcbc269e5ed76884275963feb3ce8') in 0.0170685 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/AudioClip/Body_Hit06.wav
+  artifactKey: Guid(60778320effff314683053193c164188) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Body_Hit06.wav using Guid(60778320effff314683053193c164188) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '09f402a8ea5036e9bd794115b0f197e8') in 0.0141043 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/AudioClip/Metal_Hit04.wav
+  artifactKey: Guid(00cf85603c1e326439bb09def9d578dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Metal_Hit04.wav using Guid(00cf85603c1e326439bb09def9d578dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '971d5a67e1ff8ca6e8643d73d1e0ec5d') in 0.0166307 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Material/hit_03.mat
+  artifactKey: Guid(8f9b8dcb1b450c544b5ff23142272bf4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/hit_03.mat using Guid(8f9b8dcb1b450c544b5ff23142272bf4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0249c2139aff90fac91bbc7bc6353054') in 0.0539371 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 113.403861 seconds.
+  path: Assets/Material/chaiqianduizhang-Material #2.mat
+  artifactKey: Guid(1e46e06f402f81b418e45cb81d76b952) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/chaiqianduizhang-Material #2.mat using Guid(1e46e06f402f81b418e45cb81d76b952) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ec0fb97f8b744d8e51f2acd040255e5e') in 0.0161699 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.009625 seconds.
+  path: Assets/AudioClip/Click_General.wav
+  artifactKey: Guid(fdd25a17626a52e4f9b95941d8d2d203) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/AudioClip/Click_General.wav using Guid(fdd25a17626a52e4f9b95941d8d2d203) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '957bd84d869767f7927e297bb180d8dd') in 0.0132877 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.430211 seconds.
+  path: Assets/Resources/soundevent/AWPReload01.prefab
+  artifactKey: Guid(0d98fcda42ae5594e913675848e960aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/AWPReload01.prefab using Guid(0d98fcda42ae5594e913675848e960aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f592fab01e2739ef41ad455d4b5c5f47') in 0.0099667 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.008773 seconds.
+  path: Assets/Resources/soundevent/MonDeath02.prefab
+  artifactKey: Guid(f1a589f60a5fd7d48aa5c1fa1bd422ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/MonDeath02.prefab using Guid(f1a589f60a5fd7d48aa5c1fa1bd422ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0efe3ece39d6d91141188e4c31ecd02f') in 0.0068927 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Resources/soundevent/RifleBoltPull02.prefab
+  artifactKey: Guid(752154f98a3c2cd49bdcae7b110bc3a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/RifleBoltPull02.prefab using Guid(752154f98a3c2cd49bdcae7b110bc3a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6e102c111bab440b6dc0e475be6e4b4b') in 0.0055241 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Resources/soundevent/RifleFire01.prefab
+  artifactKey: Guid(95913162406195940adfbc4dd977b50b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/RifleFire01.prefab using Guid(95913162406195940adfbc4dd977b50b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c1664154dc6cf1e51ec2480e2b004338') in 0.0026981 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Resources/soundevent/RifleBoltPush01.prefab
+  artifactKey: Guid(3bf939e0731facf4ca6a3e793bd10267) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/RifleBoltPush01.prefab using Guid(3bf939e0731facf4ca6a3e793bd10267) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '932a9ef5a01d6b666efcc17447834411') in 0.0026251 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resources/soundevent/RifleFire50ms.prefab
+  artifactKey: Guid(b2e751b0b23dd9d42b2a0be71b4509a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/soundevent/RifleFire50ms.prefab using Guid(b2e751b0b23dd9d42b2a0be71b4509a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'be757f2cc76a57543af1525a1306e757') in 0.0024809 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 237.669402 seconds.
+  path: Assets/Material/com_china-Standard_7.mat
+  artifactKey: Guid(513fa5b639ff7f0419ff9d8f0aff179b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Standard_7.mat using Guid(513fa5b639ff7f0419ff9d8f0aff179b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '680f298b9cbbe2002aed94ce1492b434') in 0.0186123 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Material/com_china-Zbs-3d_03.mat
+  artifactKey: Guid(6b10825e91e578d4996b5c6c12261fec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_03.mat using Guid(6b10825e91e578d4996b5c6c12261fec) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9680b841b4db080a2e01ba3cba78d979') in 0.0191343 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Material/com_china-Zbs-3d_09.mat
+  artifactKey: Guid(9bc2e29745c5e584ca9a8e476e998b72) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_09.mat using Guid(9bc2e29745c5e584ca9a8e476e998b72) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a8d9e4ee3ec0c46c7b4a9f4fc91f9643') in 0.0183638 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Material/com_china-Zbs-3d_05.mat
+  artifactKey: Guid(671e250966b17b542a4865adff2e28d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_05.mat using Guid(671e250966b17b542a4865adff2e28d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3f28ef99566316ee12406397d6ed021d') in 0.0162266 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Material/com_china-Zbs-3d_01.mat
+  artifactKey: Guid(e501018bc12ffce4eb61bd2d245207c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_01.mat using Guid(e501018bc12ffce4eb61bd2d245207c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8c29c3249e42628c7ad620adacb97079') in 0.0207783 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Material/com_china-Zbs-3d_10.mat
+  artifactKey: Guid(347d509a6d655db45a7774ca27f6a223) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_10.mat using Guid(347d509a6d655db45a7774ca27f6a223) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7d9c48c231ec2e312b6b9d11ce447301') in 0.0173014 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Material/com_china-Zbs-3d_06.mat
+  artifactKey: Guid(589d275b01f67e64592fc0737b31054a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_06.mat using Guid(589d275b01f67e64592fc0737b31054a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8e6242394b94d5b7b9d63521d7082dc7') in 0.0180211 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Material/com_china-Zbs-3d_08.mat
+  artifactKey: Guid(fafe1c4d05e035b4fac6e798596226e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_08.mat using Guid(fafe1c4d05e035b4fac6e798596226e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4bcd924d584fadaa0dee2c9060f018ce') in 0.0170596 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Material/com_china-Zbs-3d_04.mat
+  artifactKey: Guid(ea212c31fd959bf41ad004b3199b8569) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_04.mat using Guid(ea212c31fd959bf41ad004b3199b8569) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '03ae0bbad13cbda53bfb35b14beb3d5d') in 0.0201217 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Material/com_china-Zbs-3d_07.mat
+  artifactKey: Guid(a802745c7f9723b4d8e2382b285e16d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/com_china-Zbs-3d_07.mat using Guid(a802745c7f9723b4d8e2382b285e16d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '891921a6025ea59d2d464093fb80c315') in 0.0185946 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

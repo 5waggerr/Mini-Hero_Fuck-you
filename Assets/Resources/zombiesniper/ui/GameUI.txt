@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?> 
+<UI>
+	<UIElem>
+		<UIImage name="imgSniperAim" rect="0,0,480,320" enable="false" visible="true" layer="4">
+			<Texture material="game_ui_part3" rect="2,2,480,320" />
+		</UIImage>
+		<UIImage name="imgAutoShootAim" rect="0,0,480,320" enable="false" visible="true" layer="4">
+			<Texture material="game_ui_part1" rect="2,2,480,320" />
+		</UIImage>
+		<UIImage name="imgRocketAim" rect="0,0,480,320" enable="false" visible="true" layer="4">
+			<Texture material="game_ui_part4" rect="1,1,480,320" />
+		</UIImage>
+
+		<UIImage name="imgAlarmScreenLeft" rect="25,0,-25,320" enable="false" visible="false" layer="4">
+			<Texture material="game_ui_part1" rect="484,2,25,320" />
+		</UIImage>
+		<UIImage name="imgAlarmScreenRight" rect="455,0,25,320" enable="false" visible="false" layer="4">
+			<Texture material="game_ui_part1" rect="484,2,25,320" />
+		</UIImage>
+
+		<UIImage name="imgSniperAimLB" rect="0,0,29,25" enable="false" visible="true" layer="4">
+			<Texture material="game_ui_part1" rect="448,366,29,25" />
+		</UIImage> 
+		
+		<UIImage name="imgSniperAimRB" rect="451,0,29,25" enable="false" visible="true" layer="4">
+			<Texture material="game_ui_part1" rect="477,366,-29,25" />
+		</UIImage>
+		
+		<UIButton name="btnFire" type="click" rect="380, 20, 80, 80" enable="false" visible="false" layer="5">
+			<Normal material="game_ui_part1" rect="186,324,60,60" />
+			<Press material="game_ui_part1" rect="124,324,61,61" />
+			<Disable material="game_ui_part1" rect="124,324,61,61" />
+		</UIButton>
+		
+		<UIButton name="btnAC130" type="click" rect="400, 120, 100, 100" enable="false" visible="false" layer="5">
+			<Normal material="game_ui_part1" rect="306,323,56,53" />
+			<Press material="game_ui_part1" rect="248,324,57,52" />
+			<Disable material="game_ui_part1" rect="248,324,57,52" />
+		</UIButton>
+		<UIImage name="imgAC130Back" rect="467,150,13,31" enable="false" visible="false" layer="5">
+			<Texture material="game_ui_part1" rect="434,378,13,31" />
+		</UIImage> 
+		
+		<UIImage name="imgScore" rect="-20,287,201,34" enable="false" visible="false" layer="5">
+			<Texture material="game_ui_part3" rect="216,324,201,34" />
+		</UIImage> 
+		
+		<UIButton name="btnPauseOn" type="click" rect="-10, 289, 41, 30" enable="false" visible="false" layer="5">
+			<Normal material="game_ui_part1" rect="406, 346, 41, 30" />
+			<Press material="game_ui_part1" rect="406, 346, 41, 30" />
+			<Disable material="game_ui_part1" rect="406, 346, 41, 30" />
+		</UIButton>
+		
+		<UIButton name="btnPauseOff" type="click" rect="-10, 289, 41, 30" enable="false" visible="false" layer="5">
+			<Normal material="game_ui_part1" rect="364, 346, 41, 30" />
+			<Press material="game_ui_part1" rect="364, 346, 41, 30" />
+			<Disable material="game_ui_part1" rect="364, 346, 41, 30" />
+		</UIButton>
+		
+		<UIButton name="btnSkip" type="click" rect="28, 289, 116, 32" enable="false" visible="false" layer="5">
+			<Normal material="game_ui_part3" rect="120, 388, 116, 32" />
+			<Press material="game_ui_part3" rect="2, 380, 116, 32" />
+			<Disable material="game_ui_part3" rect="2, 380, 116, 32" />
+		</UIButton>
+
+		<UIButton name="btnSkip2" type="click" rect="28, 289, 116, 32" enable="false" visible="false" layer="5">
+			<Normal material="game_ui_part4" rect="290, 440, 116, 32" />
+			<Press material="game_ui_part4" rect="290, 407, 116, 32" />
+			<Disable material="game_ui_part4" rect="290, 407, 116, 32" />
+		</UIButton>
+
+		<UIButton name="btnGunBackGround" type="click" rect="365,260,120,59" enable="false" visible="false" layer="5">
+			<Normal material="game_ui_part1" rect="2,324,120,59" />
+			<Press material="game_ui_part1" rect="2,324,120,59" />
+			<Disable material="game_ui_part1" rect="2,324,120,59" />
+		</UIButton>
+
+		<UIImage name="weaponIcon" rect="365,265,120,59" enable="false" visible="false" layer="5">
+			<Texture material="BlackUI" rect="0,0,1,1" />
+		</UIImage>
+		
+		<UIImage name="imgGunBackGroundMask" rect="373,270,104,44" alpha = "0.8" enable="false" visible="false" layer="5">
+			<Texture material="BlackUI" rect="0,0,1,1" />
+		</UIImage>
+		
+		<UIImage name="imgWeapon1_on" rect="372, 262, 30, 19" enable="false" visible="false" layer="5">
+			<Texture material="game_ui_part1" rect="338, 378, 30, 19" />
+		</UIImage>
+		<UIImage name="imgWeapon1_off" rect="372, 262, 30, 19" enable="false" visible="false" layer="5">
+			<Texture material="game_ui_part1" rect="370, 378, 30, 19" />
+		</UIImage>
+		
+		<UIImage name="imgWeapon2_on" rect="411, 262, 30, 19" enable="false" visible="false" layer="5">
+			<Texture material="game_ui_part1" rect="306, 376, 30, 19" />
+		</UIImage>
+		<UIImage name="imgWeapon2_off" rect="411, 262, 30, 19" enable="false" visible="false" layer="5">
+			<Texture material="game_ui_part1" rect="248, 378, 30, 19" />
+		</UIImage>
+		
+		<UIImage name="imgWeapon3_on" rect="450, 262, 30, 19" enable="false" visible="false" layer="5">
+			<Texture material="game_ui_part1" rect="402, 378, 30, 19" />
+		</UIImage>
+		<UIImage name="imgWeapon3_off" rect="450, 262, 30, 19" enable="false" visible="false" layer="5">
+			<Texture material="game_ui_part1" rect="478, 366, 30, 19" />
+		</UIImage>
+		
+		<UIText name="txtGameTime" text="" rect="250,280,100,40" autoline="false" align="left" visible="false" layer="6" font="037_16" fontHD="037_32" color="202,135,21,255">
+		</UIText>
+
+		<UIImage name="imgBullet1" rect="435,105,60,19" enable="false" visible="false" layer="5">
+			<Texture material="game_ui_part1" rect="448,346,60,19" />
+		</UIImage>
+		
+		<UIImage name="imgAimCrossUp" rect="240,160,1,4" enable="false" visible="false" layer="5">
+			<Texture material="WhiteUI" rect="0,0,1,1" />
+		</UIImage>
+		<UIImage name="imgAimCrossDown" rect="240,160,1,4" enable="false" visible="false" layer="5">
+			<Texture material="WhiteUI" rect="0,0,1,1" />
+		</UIImage>
+		<UIImage name="imgAimCrossLeft" rect="240,160,4,1" enable="false" visible="false" layer="5">
+			<Texture material="WhiteUI" rect="0,0,1,1" />
+		</UIImage>
+		<UIImage name="imgAimCrossRight" rect="240,160,4,1" enable="false" visible="false" layer="5">
+			<Texture material="WhiteUI" rect="0,0,1,1" />
+		</UIImage>
+
+		<UIText name="txtOutOfRange" text="OUT OF RANGE!!" rect="140,230,200,25" autoline="false" align="center" visible="false" layer="6" font="037_16" fontHD="037_32" color="226,4,4,255">
+		</UIText>
+		
+		<UIImage name="imgWarnZombieClose" rect="129,230,221,44" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part4" rect="0,321,221,44" />
+		</UIImage>
+		<UIImage name="imgWarnKillMany" rect="142,238,196,26" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part4" rect="223,321,196,26" />
+		</UIImage>
+		<UIImage name="imgWarnAC130" rect="142,238,196,26" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part4" rect="223,321,196,26" />
+		</UIImage>
+		<UIImage name="imgWarnMissKill" rect="142,231,196,26" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part4" rect="0,410,196,26" />
+		</UIImage>
+		<UIImage name="imgWarnHeadShoot" rect="146,231,204,42" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part4" rect="0,366,204,42" />
+		</UIImage>
+		<UIImage name="imgWarnOutOfRange" rect="210,210,59,14" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part4" rect="255,412,59,14" />
+		</UIImage>
+		<UIImage name="imgWarnReloading" rect="212,205,56,19" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part4" rect="198,412,56,19" />
+		</UIImage>
+		<UIImage name="imgDontKillInoo" rect="193,210,94,15" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part4" rect="315,412,94,15" />
+		</UIImage>
+		<UIImage name="imgDontKillInooStr" rect="192,190,60,17" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part4" rect="291,373,60,17" />
+		</UIImage>
+
+		<UIImage name="imgGameResult" rect="30,29,419,261" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part2" rect="0,0,419,261" />
+		</UIImage>
+		
+		<UIImage name="imgGameResultTitleWin" rect="204,270,71,36" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part2" rect="421,0,71,36" />
+		</UIImage>
+
+		<UIImage name="imgGameResultTitleLose" rect="204,265,78,42" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part2" rect="421,38,78,42" />
+		</UIImage>
+
+		<UIImage name="imgResultCurr" rect="60,228,79,12" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part2" rect="421,81,79,12" />
+		</UIImage>
+		<UIText name="txtResultCurrNum" rect="150,221,100,20" autoline="false" align="left" visible="false" layer="6" font="037_10" fontHD="037_20" color="255,164,0,255">
+		</UIText>
+		
+		<UIImage name="imgResultBest" rect="250,228,79,18" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part2" rect="421,94,79,18" />
+		</UIImage>
+		<UIText name="txtResultBestNum" rect="340,220,100,30" autoline="false" align="left" visible="false" layer="6" font="037_16" fontHD="037_32" color="202,27,21,255">
+		</UIText>
+		
+		<UIImage name="imgResultKillNpc4" rect="70,135,80,75" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part2" rect="243,263,80,75" />
+		</UIImage>
+		<UIText name="txtResultKillNpc4Num" rect="170,140,100,30" autoline="false" align="left" visible="false" layer="6" font="037_16" fontHD="037_32" color="255,164,0,255">
+		</UIText>
+
+		<UIImage name="imgResultKillNpc3" rect="240,135,80,75" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part2" rect="162,263,80,75" />
+		</UIImage>
+		<UIText name="txtResultKillNpc3Num" rect="340,140,100,30" autoline="false" align="left" visible="false" layer="6" font="037_16" fontHD="037_32" color="255,164,0,255">
+		</UIText>
+
+		<UIImage name="imgResultKillNpc2" rect="70,55,80,75" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part2" rect="81,263,80,75" />
+		</UIImage>
+		<UIText name="txtResultKillNpc2Num" rect="170,60,100,30" autoline="false" align="left" visible="false" layer="6" font="037_16" fontHD="037_32" color="255,164,0,255">
+		</UIText>
+
+		<UIImage name="imgResultKillNpc1" rect="240,55,80,75" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part2" rect="0,263,80,75" />
+		</UIImage>
+		<UIText name="txtResultKillNpc1Num" rect="340,60,100,30" autoline="false" align="left" visible="false" layer="6" font="037_16" fontHD="037_32" color="255,164,0,255">
+		</UIText>
+		
+		<UIImage name="imgGamePauseMask" rect="0,0,480,320" alpha="0.8" enable="false" visible="false" layer="7">
+			<Texture material="BlackUI" rect="0,0,1,1" />
+		</UIImage>
+		<UIImage name="imgGamePause" rect="58,65,364,215" enable="false" visible="false" layer="7">
+			<Texture material="pause_pop_texture" rect="0,0,364,215" />
+		</UIImage>
+		<UIImage name="imgGamePauseTitle" rect="216,280,48,25" enable="false" visible="false" layer="7">
+			<Texture material="pause_pop_texture" rect="453,22,48,25" />
+		</UIImage>
+		
+		<UIImage name="imgGamePauseMusic" rect="120,205,40,20" enable="false" visible="false" layer="7">
+			<Texture material="pause_pop_texture" rect="453,0,40,20" />
+		</UIImage>
+		<UIButton name="btnPauseMusicON" type="click" rect="200, 200, 86, 27" enable="false" visible="false" layer="7">
+			<Normal material="pause_pop_texture" rect="365, 168, 86, 27" />
+			<Press material="pause_pop_texture" rect="365, 196, 86, 27" />
+			<Disable material="pause_pop_texture" rect="365, 196, 86, 27" />
+		</UIButton>
+		<UIButton name="btnPauseMusicOFF" type="click" rect="300, 200, 86, 27" enable="false" visible="false" layer="7">
+			<Normal material="pause_pop_texture" rect="365, 112, 86, 27" />
+			<Press material="pause_pop_texture" rect="365, 140, 86, 27" />
+			<Disable material="pause_pop_texture" rect="365, 140, 86, 27" />
+		</UIButton>
+		
+		<UIImage name="imgGamePauseSound" rect="120,155,40,20" enable="false" visible="false" layer="7">
+			<Texture material="pause_pop_texture" rect="453,48,40,20" />
+		</UIImage>
+		<UIButton name="btnPauseSoundON" type="click" rect="200, 150, 86, 27" enable="false" visible="false" layer="7">
+			<Normal material="pause_pop_texture" rect="365, 168, 86, 27" />
+			<Press material="pause_pop_texture" rect="365, 196, 86, 27" />
+			<Disable material="pause_pop_texture" rect="365, 196, 86, 27" />
+		</UIButton>
+		<UIButton name="btnPauseSoundOFF" type="click" rect="300, 150, 86, 27" enable="false" visible="false" layer="7">
+			<Normal material="pause_pop_texture" rect="365, 112, 86, 27" />
+			<Press material="pause_pop_texture" rect="365, 140, 86, 27" />
+			<Disable material="pause_pop_texture" rect="365, 140, 86, 27" />
+		</UIButton>
+		
+		<UIButton name="btnPauseBack" type="click" rect="5, 55, 153, 38" enable="false" visible="false" layer="7">
+			<Normal material="pause_pop_texture" rect="267, 303, 153, 38" />
+			<Press material="pause_pop_texture" rect="267, 343, 150, 37" />
+			<Disable material="pause_pop_texture" rect="267, 343, 150, 37" />
+		</UIButton>
+		
+		<UIButton name="btnPauseRetry" type="click" rect="164, 55, 153, 38" enable="false" visible="false" layer="7">
+			<Normal material="pause_pop_texture" rect="0, 354, 153, 38" />
+			<Press material="pause_pop_texture" rect="0, 394, 153, 38" />
+			<Disable material="pause_pop_texture" rect="0, 394, 153, 38" />
+		</UIButton>
+		
+		<UIButton name="btnPauseResume" type="click" rect="322, 55, 153, 38" enable="false" visible="false" layer="7">
+			<Normal material="pause_pop_texture" rect="267, 224, 153, 38" />
+			<Press material="pause_pop_texture" rect="267, 264, 153, 38" />
+			<Disable material="pause_pop_texture" rect="267, 264, 153, 38" />
+		</UIButton>
+
+		<UIImage name="imgHelpClick" rect="0,0,49,49" enable="false" visible="false" layer="5">
+			<Texture material="BlackUI" rect="0,0,1,1" />
+		</UIImage>
+		
+		<UIImage name="imgHelpIcon" rect="0,0,40,40" enable="false" visible="false" layer="5">
+			<Texture material="BlackUI" rect="0,0,1,1" />
+		</UIImage>
+		
+		<UIText name="txtHelpDesc" text="" rect="110,130,260,120" autoline="true" align="center" visible="false" layer="5" font="037_10" fontHD="037_20" color="255,255,255,255">
+		</UIText>
+		
+		<UIText name="txtMainChar" text="Hello" rect="15,90,200,130" autoline="true" align="left" visible="false" layer="6" font="037_8" fontHD="037_16" color="202,135,21,255">
+		</UIText>
+		
+		<UIImage name="imgPOPMask" rect="0,0,480,320" enable="false" visible="false" alpha="0.8" layer="7">
+			<Texture material="BlackUI" rect="0,0,1,1" />
+		</UIImage>
+		<UIImage name="imgPOPBack" rect="108,105,265,137" enable="false" visible="false" layer="7">
+			<Texture material="pause_pop_texture" rect="0,216,265,137" />
+		</UIImage>
+		<UIText name="txtPOPText" text="Hello" rect="145,80,190,130" autoline="true" align="center" visible="false" layer="7" font="037_8" fontHD="037_16" color="202,135,21,255">
+		</UIText>
+		<UIImage name="imgPOPRetryTxt" rect="138,160,208,45" enable="false" visible="false" layer="7">
+			<Texture material="game_ui_part4" rect="205,366,208,45" />
+		</UIImage>
+		<UIImage name="imgPOPQuitTxt" rect="147,175,193,16" enable="false" visible="false" layer="7">
+			<Texture material="game_ui_part4" rect="223,349,193,16" />
+		</UIImage>
+		<UIButton name="btnPOPConfirm" type="click" rect="150, 120, 86, 27" enable="false" visible="false" layer="7">
+			<Normal material="pause_pop_texture" rect="365, 56, 86, 27" />
+			<Press material="pause_pop_texture" rect="365, 84, 86, 27" />
+			<Disable material="pause_pop_texture" rect="365, 84, 86, 27" />
+		</UIButton>
+		<UIButton name="btnPOPCancel" type="click" rect="250, 120, 86, 27" enable="false" visible="false" layer="7">
+			<Normal material="pause_pop_texture" rect="365, 0, 86, 27" />
+			<Press material="pause_pop_texture" rect="365, 28, 86, 27" />
+			<Disable material="pause_pop_texture" rect="365, 28, 86, 27" />
+		</UIButton>
+
+		<UIImage name="imgRod" rect="25,110,213,55" enable="false" visible="false" layer="7">
+			<Texture material="game_ui_part3" rect="2,324,213,55" />
+		</UIImage>
+		
+		<UIImage name="imgMovieUp" rect="0,280,480,40" enable="false" visible="false" layer="7">
+			<Texture material="BlackUI" rect="2,2,1,1" />
+		</UIImage>
+		<UIImage name="imgMovieDown" rect="0,0,480,40" enable="false" visible="false" layer="7">
+			<Texture material="BlackUI" rect="2,2,1,1" />
+		</UIImage>
+		
+		<UIImage name="fadeimage" rect="0,0,480,320" enable="false" visible="false" layer="7">
+			<Texture material="BlackUI" rect="2,2,1,1" />
+		</UIImage>
+
+		<UIImage name="preload1" rect="-10,0,1,1" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part1" rect="0,0,1,1" />
+		</UIImage>
+		<UIImage name="preload2" rect="-10,0,1,1" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part2" rect="0,0,1,1" />
+		</UIImage>
+		<UIImage name="preload3" rect="-10,0,1,1" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part3" rect="0,0,1,1" />
+		</UIImage>
+		<UIImage name="preload4" rect="-10,0,1,1" enable="false" visible="false" layer="6">
+			<Texture material="game_ui_part4" rect="0,0,1,1" />
+		</UIImage>
+
+		<UIImage name="mouseicon" rect="0,0,21,32" enable="false" visible="false" layer="7">
+			<Texture material="mouse" rect="0,0,21,32" />
+		</UIImage>
+	</UIElem>
+	<UIAnimation>
+		<Animation name="fadein" control_id="fadeimage" >
+			<Alpha time="1" range="-1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="fadeout" control_id="fadeimage" >
+			<Alpha time="1" range="1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="fadeready" control_id="fadeimage" >
+			<Alpha time="0.5" range="0" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="outofrange" control_id="txtOutOfRange" >
+			<Alpha time="1" range="-1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="bulletInterval" control_id="imgBullet1" >
+			<Translate time="1" offset="-30,0"/>
+		</Animation>
+		<Animation name="helpDescFadeOut" control_id="txtHelpDesc" >
+			<Alpha time="1" range="-1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="gameui_movein" control_id="btnGunBackGround,weaponIcon,imgWeapon1_on,imgWeapon1_off,imgWeapon2_on,imgWeapon2_off,imgWeapon3_on,imgWeapon3_off,btnFire,btnAC130,imgAC130Back" >
+			<Translate time="0.5" offset="-100,0" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="gameui_weaponmask" control_id="imgGunBackGroundMask" >
+			<Cliping time="1" offset="0,-44" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="gameui_alarmscreen_left" control_id="imgAlarmScreenLeft" >
+			<Alpha time="1" range="-1" restore="false" loop ="true" reverse="false"/>
+		</Animation>
+		<Animation name="gameui_alarmscreen_right" control_id="imgAlarmScreenRight" >
+			<Alpha time="1" range="-1" restore="false" loop ="true" reverse="false"/>
+		</Animation>
+		<Animation name="gameui_ac130moveout" control_id="btnAC130,imgAC130Back" >
+			<Translate time="1" offset="100,0" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		
+		<Animation name="gameui_moviefadein" control_id="fadeimage" >
+			<Alpha time="0.05" range="-1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="gameui_moviefadeout" control_id="fadeimage" >
+			<Alpha time="0.05" range="1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+
+		<Animation name="gameui_movieup" control_id="imgMovieUp" >
+			<Translate time="0.05" offset="0,-40" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="gameui_moviedown" control_id="imgMovieDown" >
+			<Translate time="0.05" offset="0,40" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		
+		<Animation name="imgWarnZombieClose_fadeout" control_id="imgWarnZombieClose" >
+			<Alpha time="5" range="-1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="imgWarnKillMany_fadeout" control_id="imgWarnKillMany" >
+			<Alpha time="2" range="-1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="imgWarnAC130_fadeout" control_id="imgWarnAC130" >
+			<Alpha time="2" range="-1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="imgWarnMissKill_fadeout" control_id="imgWarnMissKill" >
+			<Alpha time="2" range="-1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="imgWarnHeadShoot_fadeout" control_id="imgWarnHeadShoot" >
+			<Alpha time="2" range="-1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="imgWarnOutOfRange_fadeout" control_id="imgWarnOutOfRange" >
+			<Alpha time="2" range="-1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="imgWarnReloading_fadeout" control_id="imgWarnReloading" >
+			<Alpha time="2" range="-1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="imgDontKillInoo_fadeout" control_id="imgDontKillInoo" >
+			<Alpha time="2" range="-1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+		<Animation name="imgDontKillInooStr_fadeout" control_id="imgDontKillInooStr" >
+			<Alpha time="2" range="-1" restore="false" loop ="false" reverse="false"/>
+		</Animation>
+	</UIAnimation>
+</UI>

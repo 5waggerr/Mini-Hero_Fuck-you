@@ -1,0 +1,489 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <LangVersion>4</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>10.0.20506</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <RootNamespace></RootNamespace>
+    <ProjectGuid>{2436016C-F2E1-7C71-1EE1-F7BC15CBE862}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <BaseDirectory>Assets</BaseDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>Temp\bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2017_4_40;UNITY_2017_4;UNITY_2017;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_GENERICS;ENABLE_PVR_GI;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_SPRITERENDERER_FLIPPING;ENABLE_SPRITES;ENABLE_GRID;ENABLE_TILEMAP;ENABLE_TERRAIN;ENABLE_RAKNET;ENABLE_DIRECTOR;ENABLE_UNET;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_WEBCAM;ENABLE_WWW;ENABLE_CLOUD_SERVICES_COLLAB;ENABLE_CLOUD_SERVICES_COLLAB_SOFTLOCKS;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_HUB;ENABLE_CLOUD_PROJECT_ID;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_UNET;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_TIMELINE;ENABLE_EDITOR_METRICS;ENABLE_EDITOR_METRICS_CACHING;ENABLE_NATIVE_ARRAY;ENABLE_SPRITE_MASKING;INCLUDE_DYNAMIC_GI;INCLUDE_GI;ENABLE_MONO_BDWGC;PLATFORM_SUPPORTS_MONO;INCLUDE_PUBNUB;ENABLE_PLAYMODE_TESTS_RUNNER;ENABLE_VIDEO;ENABLE_RMGUI;ENABLE_PACKMAN;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_STYLE_SHEETS;ENABLE_LOCALIZATION;PLATFORM_ANDROID;UNITY_ANDROID;UNITY_ANDROID_API;ENABLE_SUBSTANCE;ENABLE_EGL;ENABLE_NETWORK;ENABLE_RUNTIME_GI;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_UNITYWEBREQUEST;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_EVENT_QUEUE;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_NATIVE_CRASH_REPORTING;PLATFORM_SUPPORTS_ADS_ID;UNITY_CAN_SHOW_SPLASH_SCREEN;ENABLE_VR;ENABLE_AR;ENABLE_SPATIALTRACKING;ENABLE_UNITYADS_RUNTIME;UNITY_UNITYADS_API;ENABLE_MONO;NET_2_0_SUBSET;ENABLE_PROFILER;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_WIN;ENABLE_NATIVE_ARRAY_CHECKS;UNITY_TEAM_LICENSE;UNITY_PRO_LICENSE;UNITY_HAS_GOOGLEVR;UNITY_HAS_TANGO</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169</NoWarn>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>Temp\bin\Release\</OutputPath>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169</NoWarn>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.XML" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="UnityEngine">
+      <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor">
+      <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEditor.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ACTION_ENUM.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\AESUtils.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\AnimFrame_ZombieNormal.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\AnimFrame_ZombieNurse.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\AnimFrame_ZombiePolice.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\AnimFrame_ZombieSwat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\AnimInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\AnimInfoList.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\AnimInfoListType.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\AssetStream.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\AutoDestruct.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CAchievement.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CAnim.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CartoonEnum.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CAStar.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CBillBoard.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CBoneAnim.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CDataCollect.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CDataCollectManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CFrameAnim.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CGameCenter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ChannelTexture.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CIAPCell.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CImageAnim.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CImageMsg.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CImageMsgStrike.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CMemoryPool.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CMoveBase.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CMoveGo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CMoveRotate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CMoveStand.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CNail.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CONDITION_TYPE.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ConstantValue.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CPathPara.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CRanking.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CRect.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CRectPara.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CRollText.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CShopCell.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CShopPower.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CSinglePara.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CTerrianWarn.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CTextImage.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CTextImageFade.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CTextPrint.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CustomBase.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CZombieWave.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CZombieWaveManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CZombieWaveManagerLogic.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\dcGameSceneEnum.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\dcIAPEnum.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\dcItemEnum.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\DESUtils.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\DialogEnum.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\FIRE_EFFECT_TYPE.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\FrameCounter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GameCenterPlugin.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GameHelpState.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GameResult.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GameShopStage.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GameShopState.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GizmosShow.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HttpManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\IAPInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\IAPPlugin.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\IconInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ImageMsgEnum1.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ImageMsgEnum2.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ImageMsgEnum3.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iMovieAudio.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iWeapon.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iWeaponData.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iWeaponInfoBase.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniper3DCamera.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperAC130.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperAlphaDisappear.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperAnimEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperBullet.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperBunker.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperCamera.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperCameraConfig.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperCartoonUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperCartoonUIWin.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperContainerAnimEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperCreditsUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperDataCollect.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperEffectManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperGame.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperGameApp.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperGameHelp.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperGameScene.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperGameScene1.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperGameSceneBase.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperGameShop.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperGameState.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperGameUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperGridInfoCenter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperGridInfoConfig.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperGunCenter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperGunConfig.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperHelpUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperIAP.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperIAPUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperIconCenter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperIconConfig.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperInnocence.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperKillZombie.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperLoadUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperLocalNotification.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperMapUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperMarketAnimEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperMenuUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperMiniMap.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperMoonWalk.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperMove.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperNightVision.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperNpc.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperNpcManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperOilCan.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperOptionUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperPerfabManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperReadyHelp.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperReadyUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperResultUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperRocket.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperShadow.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperShopUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperSoundManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperTexture2D.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperThrowMine.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperTruck.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperTruckAnimEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperWayPointCenter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperWayPointConfig.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperWeaponManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperZombieDog.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperZombieFool.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperZombieSmart.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperZombieWaveCenter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperZombieWaveConfig.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperZombieWaveLogicConfig.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieSniperZone.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iZombieWayPoint.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\ArrayMetadata.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\Condition.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\ExporterFunc.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\FsmContext.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\IJsonWrapper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\ImporterFunc.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\JsonData.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\JsonDataType.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\JsonException.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\JsonMapper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\JsonReader.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\JsonToken.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\JsonWriter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\Lexer.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\ObjectMetadata.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\OrderedDictionaryEnumerator.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\ParserToken.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\PropertyMetadata.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\WrapperFactory.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LitJson\WriterContext.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LocalNotificationWrapper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LogicWaveFormula.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LogicWaveGlobal.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LogicWaveInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\MeshAnimation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\MeshAnimationClip.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\MiscPlugin.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\MobileMovieTexture.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ModelAnimation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ModelInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\NailInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\NpcAiType.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\NpcType.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\OilCanPoint.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\OpenClikPlugin.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PathManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PathPointMaker.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PathPointMover.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PathRectMaker.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PathRectMaker1.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PathSingleMaker.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PhysicLayer.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PowerUpEnum.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PowerUpInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Properties\AssemblyInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\RunAndDie.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\RunForward.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SceneEnum.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\StartZone.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TerrianWarnInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Test.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TestMobileTexture.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TextImageInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TrinitiMeshAnimation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TrinitiMeshClip.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TrinitiModelAnimation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TrinitiModelAnimation_A.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TrinitiSerializeSkinMesh2MeshScript.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TUIMove.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TUIScript.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TUITextureAnim.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\VideoScript.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\WayPath.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\WayPoint.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\WayPointPath.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\WEAPON_TYPE.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\XAdManagerWrapper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\XXTEAUtils.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ZombieBaseInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ZombieGroupInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ZombieGroupUnit.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ZombieWaveInfo.cs" />
+     <None Include="Assets\Shader\0\LightMap.shader" />
+     <None Include="Assets\Resources\zombiesniper\fonts\materials\037_8_cfg.txt" />
+     <None Include="Assets\TextAsset\ZombieWaveConfig0.txt" />
+     <None Include="Assets\Shader\Shader.shader" />
+     <None Include="Assets\Shader\ModelTransparentForShadow.shader" />
+     <None Include="Assets\Resources\zombiesniper\ui\OptionUI.txt" />
+     <None Include="Assets\TextAsset\ZombieWaveLogicConfig0.txt" />
+     <None Include="Assets\TextAsset\GridInfoConfig0.txt" />
+     <None Include="Assets\TextAsset\WeaponInfoBase.txt" />
+     <None Include="Assets\Resources\zombiesniper\ui\LoadingUI.txt" />
+     <None Include="Assets\Shader\SingleColor.shader" />
+     <None Include="Assets\Resources\zombiesniper\fonts\materials\037_10_cfg.txt" />
+     <None Include="Assets\Shader\YCrCbtoRGB.shader" />
+     <None Include="Assets\Resources\zombiesniper\ui\ReadyUI.txt" />
+     <None Include="Assets\Resources\zombiesniper\ui\ShopUI.txt" />
+     <None Include="Assets\Shader\LightMap.shader" />
+     <None Include="Assets\TextAsset\IconCfg.txt" />
+     <None Include="Assets\Resources\zombiesniper\ui\MenuUI.txt" />
+     <None Include="Assets\Resources\zombiesniper\fonts\materials\037_32_cfg.txt" />
+     <None Include="Assets\Resources\zombiesniper\ui\GameUI.txt" />
+     <None Include="Assets\Resources\zombiesniper\ui\CreditsUI.txt" />
+     <None Include="Assets\Resources\zombiesniper\fonts\materials\037_20_cfg.txt" />
+     <None Include="Assets\Resources\zombiesniper\ui\IAPUI.txt" />
+     <None Include="Assets\Shader\Model.shader" />
+     <None Include="Assets\Shader\Sprite.shader" />
+     <None Include="Assets\Resources\zombiesniper\fonts\materials\037_16_cfg.txt" />
+     <None Include="Assets\Shader\LightMapTransparent.shader" />
+     <None Include="Assets\Shader\LightMapTwoSides.shader" />
+     <None Include="Assets\Shader\Model_Color.shader" />
+     <None Include="Assets\TextAsset\WayPointConfig0.txt" />
+     <None Include="Assets\Resources\zombiesniper\ui\HelpUI.txt" />
+ <Reference Include="UnityEngine.CoreModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.CoreModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.AccessibilityModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.AccessibilityModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.ParticleSystemModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.ParticleSystemModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.PhysicsModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.VehiclesModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.VehiclesModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.ClothModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.ClothModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.AIModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.AIModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.AnimationModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.AnimationModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.TextRenderingModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.TextRenderingModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UIModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.UIModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.TerrainPhysicsModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.TerrainPhysicsModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.IMGUIModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.IMGUIModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.ClusterInputModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.ClusterInputModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.ClusterRendererModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.ClusterRendererModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UNETModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.UNETModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.DirectorModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.DirectorModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UnityAnalyticsModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.UnityAnalyticsModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.PerformanceReportingModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.PerformanceReportingModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UnityConnectModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.UnityConnectModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.WebModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.WebModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.ARModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.ARModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.VRModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.VRModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UIElementsModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.UIElementsModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.StyleSheetsModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.StyleSheetsModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.AssetBundleModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.AssetBundleModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.AudioModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.AudioModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.CrashReportingModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.CrashReportingModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.GameCenterModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.GameCenterModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.GridModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.GridModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.ImageConversionModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.ImageConversionModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.InputModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.InputModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.JSONSerializeModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.JSONSerializeModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.ParticlesLegacyModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.ParticlesLegacyModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Physics2DModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.Physics2DModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.ScreenCaptureModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.ScreenCaptureModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.SharedInternalsModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.SharedInternalsModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.SpriteMaskModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteMaskModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.SpriteShapeModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteShapeModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.TerrainModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.TerrainModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.TilemapModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.TilemapModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UnityWebRequestModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UnityWebRequestAudioModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestAudioModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UnityWebRequestTextureModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UnityWebRequestWWWModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.VideoModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.VideoModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.WindModule">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/Managed/UnityEngine/UnityEngine.WindModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UI">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/UnityExtensions/Unity/GUISystem/UnityEngine.UI.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.TestRunner">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/UnityExtensions/Unity/TestRunner/UnityEngine.TestRunner.dll</HintPath>
+ </Reference>
+ <Reference Include="nunit.framework">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/UnityExtensions/Unity/TestRunner/net35/unity-custom/nunit.framework.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Timeline">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/UnityExtensions/Unity/Timeline/RuntimeEditor/UnityEngine.Timeline.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UIAutomation">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/UnityExtensions/Unity/UIAutomation/UnityEngine.UIAutomation.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Networking">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/UnityExtensions/Unity/Networking/UnityEngine.Networking.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.GoogleAudioSpatializer">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/UnityExtensions/Unity/UnityGoogleAudioSpatializer/RuntimeEditor/UnityEngine.GoogleAudioSpatializer.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.HoloLens">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/UnityExtensions/Unity/UnityHoloLens/RuntimeEditor/UnityEngine.HoloLens.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.SpatialTracking">
+ <HintPath>D:/Unity/Editors/Unity 2017/Editor/Data/UnityExtensions/Unity/UnitySpatialTracking/RuntimeEditor/UnityEngine.SpatialTracking.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Analytics">
+ <HintPath>C:/Users/Tareq/AppData/Local/Unity/cache/packages/packages.unity.com/com.unity.analytics@2.0.13/UnityEngine.Analytics.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Purchasing">
+ <HintPath>C:/Users/Tareq/AppData/Local/Unity/cache/packages/packages.unity.com/com.unity.purchasing@0.0.19/UnityEngine.Purchasing.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.StandardEvents">
+ <HintPath>C:/Users/Tareq/AppData/Local/Unity/cache/packages/packages.unity.com/com.unity.standardevents@1.0.10/UnityEngine.StandardEvents.dll</HintPath>
+ </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="Assembly-CSharp-firstpass.csproj">
+      <Project>{4F824087-F04B-F7EF-9E02-52585A3352BB}</Project>      <Name>Assembly-CSharp-firstpass</Name>    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  
+</Project>
